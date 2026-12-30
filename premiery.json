@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:37:24+01:00",
+  "updated": "2026-12-30T08:54:12+01:00",
   "items": [
     {
       "type": "game",
@@ -862,6 +862,96 @@
       "url": "https://www.igdb.com/games/witchbrook"
     },
     {
+      "type": "game",
+      "title": "CrisisX",
+      "creator": "HK HERO ENTERTAINMENT",
+      "date": null,
+      "month": null,
+      "platforms": [
+        "Android",
+        "PC (Microsoft Windows)",
+        "iOS"
+      ],
+      "season": null,
+      "popularity": 5,
+      "url": "https://www.igdb.com/games/crisisx"
+    },
+    {
+      "type": "game",
+      "title": "DDoD",
+      "creator": "The Future Entertainment Company",
+      "date": null,
+      "month": null,
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "season": null,
+      "popularity": 5,
+      "url": "https://www.igdb.com/games/ddod"
+    },
+    {
+      "type": "game",
+      "title": "Lost Hellden",
+      "creator": "Artisan Studios",
+      "date": null,
+      "month": null,
+      "platforms": [
+        "Xbox Series X|S",
+        "PlayStation 4",
+        "PC (Microsoft Windows)",
+        "PlayStation 5",
+        "Nintendo Switch"
+      ],
+      "season": null,
+      "popularity": 11,
+      "url": "https://www.igdb.com/games/lost-hellden"
+    },
+    {
+      "type": "game",
+      "title": "My Femboy Roommate: Special Weekend",
+      "creator": "Softboi Games",
+      "date": null,
+      "month": null,
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "season": null,
+      "popularity": 9,
+      "url": "https://www.igdb.com/games/my-femboy-roommate-special-weekend"
+    },
+    {
+      "type": "game",
+      "title": "Spook-A-Boo",
+      "creator": "Wala Interactive",
+      "date": null,
+      "month": null,
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "PlayStation 5",
+        "Nintendo Switch"
+      ],
+      "season": null,
+      "popularity": 5,
+      "url": "https://www.igdb.com/games/spook-a-boo"
+    },
+    {
+      "type": "game",
+      "title": "V.E.D.A: The Awakening of Souls",
+      "creator": "",
+      "date": null,
+      "month": null,
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "PlayStation 5",
+        "Nintendo Switch"
+      ],
+      "season": null,
+      "popularity": 5,
+      "url": "https://www.igdb.com/games/v-dot-e-d-dot-a-the-awakening-of-souls"
+    },
+    {
       "type": "movie",
       "title": "Asteriks i Obeliks: Królestwo Nubii",
       "creator": "Alexandre Heboyan",
@@ -1199,7 +1289,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 121.263,
+      "popularity": 130.1895,
       "url": "https://www.themoviedb.org/movie/1421903"
     },
     {
@@ -1331,7 +1421,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 4.034,
+      "popularity": 4.1407,
       "url": "https://www.themoviedb.org/movie/1425472"
     },
     {
@@ -1369,7 +1459,7 @@
         "Netflix"
       ],
       "season": 1,
-      "popularity": 28.5199,
+      "popularity": 27.5356,
       "url": "https://www.themoviedb.org/tv/294607/season/1"
     },
     {
@@ -2226,336 +2316,6 @@
     },
     {
       "type": "book",
-      "title": "Bleed The Vow",
-      "creator": "Emily Blackwood",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0,
-      "url": "https://lubimyczytac.pl/ksiazka/5270939/bleed-the-vow"
-    },
-    {
-      "type": "book",
-      "title": "Boska komedia",
-      "creator": "Dante Alighieri",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 14511,
-      "url": "https://lubimyczytac.pl/ksiazka/5279785/boska-komedia"
-    },
-    {
-      "type": "book",
-      "title": "Change of Hart",
-      "creator": "Bailey Hannah",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 18,
-      "url": "https://lubimyczytac.pl/ksiazka/5258101/change-of-hart"
-    },
-    {
-      "type": "book",
-      "title": "Cosmic Fates",
-      "creator": "G. Bailey",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0,
-      "url": "https://lubimyczytac.pl/ksiazka/5239114/cosmic-fates"
-    },
-    {
-      "type": "book",
-      "title": "Dark lies",
-      "creator": "Lena Serkowska",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 5,
-      "url": "https://lubimyczytac.pl/ksiazka/5224556/dark-lies"
-    },
-    {
-      "type": "book",
-      "title": "Dzieci Nieba",
-      "creator": "Vernor Vinge",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 138,
-      "url": "https://lubimyczytac.pl/ksiazka/4945840/dzieci-nieba"
-    },
-    {
-      "type": "book",
-      "title": "Eternal Shadows",
-      "creator": "Wiktoria Larsson",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 12,
-      "url": "https://lubimyczytac.pl/ksiazka/5232865/eternal-shadows"
-    },
-    {
-      "type": "book",
-      "title": "Eternauta",
-      "creator": "Héctor Germán Oesterheld",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 26,
-      "url": "https://lubimyczytac.pl/ksiazka/5273900/eternauta"
-    },
-    {
-      "type": "book",
-      "title": "Grafiki fantastyczne Tadeusza Cieślewskiego syna",
-      "creator": "Katarzyna Urbańska",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0,
-      "url": "https://lubimyczytac.pl/ksiazka/5279931/grafiki-fantastyczne-tadeusza-cieslewskiego-syna"
-    },
-    {
-      "type": "book",
-      "title": "Granice algorytmu. Etyczne wykorzystanie sztucznej inteligencji, narzędzi webowych i baz danych literatury w przygotowaniu prac dyplomowych",
-      "creator": "Dariusz Raś",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0,
-      "url": "https://lubimyczytac.pl/ksiazka/5279179/granice-algorytmu-etyczne-wykorzystanie-sztucznej-inteligencji-narzedzi-webowych-i-baz-danych-literatury-w-przygotowaniu-prac-dyplomowych"
-    },
-    {
-      "type": "book",
-      "title": "Listy na wietrze",
-      "creator": "Helena Gleń",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 1,
-      "url": "https://lubimyczytac.pl/ksiazka/5277633/listy-na-wietrze"
-    },
-    {
-      "type": "book",
-      "title": "Menedżerska sztafeta. Jak rodzić liderów",
-      "creator": "Mariusz Poltorak",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0,
-      "url": "https://lubimyczytac.pl/ksiazka/5280674/menedzerska-sztafeta-jak-rodzic-liderow"
-    },
-    {
-      "type": "book",
-      "title": "Nie dzwonię z call center. Dzwonię, żeby się spotkać",
-      "creator": "Mariusz Poltorak",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0,
-      "url": "https://lubimyczytac.pl/ksiazka/5280675/nie-dzwonie-z-call-center-dzwonie-zeby-sie-spotkac"
-    },
-    {
-      "type": "book",
-      "title": "Novella about Rock",
-      "creator": "Brandon Sanderson",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 586,
-      "url": "https://lubimyczytac.pl/ksiazka/4967544/novella-about-rock"
-    },
-    {
-      "type": "book",
-      "title": "Okruchy - Przeistoczenie",
-      "creator": "Agnieszka Front",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 2,
-      "url": "https://lubimyczytac.pl/ksiazka/5231857/okruchy-przeistoczenie"
-    },
-    {
-      "type": "book",
-      "title": "Paint Me Like Your Dead Girls",
-      "creator": "Cynthia Murphy",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 4,
-      "url": "https://lubimyczytac.pl/ksiazka/5233120/paint-me-like-your-dead-girls"
-    },
-    {
-      "type": "book",
-      "title": "Past Master. Nine Hundred Grandmothers",
-      "creator": "R.A. Lafferty",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 117,
-      "url": "https://lubimyczytac.pl/ksiazka/298981/past-master-nine-hundred-grandmothers"
-    },
-    {
-      "type": "book",
-      "title": "Princess of Lies",
-      "creator": "Alyssa Pickering",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 1,
-      "url": "https://lubimyczytac.pl/ksiazka/5272380/princess-of-lies"
-    },
-    {
-      "type": "book",
-      "title": "Reportaż o Gostyninie",
-      "creator": "Paweł Reszka",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 14,
-      "url": "https://lubimyczytac.pl/ksiazka/5246908/reportaz-o-gostyninie"
-    },
-    {
-      "type": "book",
-      "title": "Set life",
-      "creator": "K. G. Wukla",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 118,
-      "url": "https://lubimyczytac.pl/ksiazka/5203995/set-life"
-    },
-    {
-      "type": "book",
-      "title": "Shaman King #28",
-      "creator": "Hiroyuki Takei",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 53,
-      "url": "https://lubimyczytac.pl/ksiazka/5280180/shaman-king-28"
-    },
-    {
-      "type": "book",
-      "title": "Sideshow",
-      "creator": "Sheri S. Tepper",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 71,
-      "url": "https://lubimyczytac.pl/ksiazka/4945283/sideshow"
-    },
-    {
-      "type": "book",
-      "title": "Sprzedażowa szachownica. Pięć ruchów sprzedaży do mata, które potwierdza nauka",
-      "creator": "Mariusz Poltorak",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0,
-      "url": "https://lubimyczytac.pl/ksiazka/5280654/sprzedazowa-szachownica-piec-ruchow-sprzedazy-do-mata-ktore-potwierdza-nauka"
-    },
-    {
-      "type": "book",
-      "title": "Strażnicy Pereł. Tom I",
-      "creator": "Emil Rosiec",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 2,
-      "url": "https://lubimyczytac.pl/ksiazka/5277189/straznicy-perel-tom-i"
-    },
-    {
-      "type": "book",
-      "title": "Subtelne łowy",
-      "creator": "Ernst Jünger",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 10,
-      "url": "https://lubimyczytac.pl/ksiazka/5276669/subtelne-lowy"
-    },
-    {
-      "type": "book",
-      "title": "The Reckoning of Starlight",
-      "creator": "Samantha Amstutz",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 1,
-      "url": "https://lubimyczytac.pl/ksiazka/5243264/the-reckoning-of-starlight"
-    },
-    {
-      "type": "book",
-      "title": "Torchfire",
-      "creator": "Moira Buffini",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 5,
-      "url": "https://lubimyczytac.pl/ksiazka/5223232/torchfire"
-    },
-    {
-      "type": "book",
-      "title": "Unravel Me",
-      "creator": "Becka Mack",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 136,
-      "url": "https://lubimyczytac.pl/ksiazka/5238660/unravel-me"
-    },
-    {
-      "type": "book",
-      "title": "Zadomowiona. Danuta Mostwin pomiędzy Polską a Ameryką (1921-2010)",
-      "creator": "Beata Halicka",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 1,
-      "url": "https://lubimyczytac.pl/ksiazka/5277454/zadomowiona-danuta-mostwin-pomiedzy-polska-a-ameryka-1921-2010"
-    },
-    {
-      "type": "book",
-      "title": "Złodziej wspomnień osobistych",
-      "creator": "Adrian Zawadzki",
-      "date": "2026-12-31",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0,
-      "url": "https://lubimyczytac.pl/ksiazka/5268442/zlodziej-wspomnien-osobistych"
-    },
-    {
-      "type": "book",
       "title": "Iskra światła",
       "creator": "Jodi Picoult",
       "date": "2027-01-01",
@@ -2563,7 +2323,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1358,
-      "url": "https://lubimyczytac.pl/ksiazka/5276526/iskra-swiatla"
+      "url": "https://lubimyczytac.pl/ksiazka/5276526/iskra-swiatla",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2574,7 +2335,8 @@
       "platforms": [],
       "season": null,
       "popularity": 18037,
-      "url": "https://lubimyczytac.pl/ksiazka/5265439/male-kobietki"
+      "url": "https://lubimyczytac.pl/ksiazka/5265439/male-kobietki",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2585,7 +2347,8 @@
       "platforms": [],
       "season": null,
       "popularity": 9014,
-      "url": "https://lubimyczytac.pl/ksiazka/5260548/poziom-smierci-wydanie-jubileuszowe"
+      "url": "https://lubimyczytac.pl/ksiazka/5260548/poziom-smierci-wydanie-jubileuszowe",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2596,7 +2359,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1820,
-      "url": "https://lubimyczytac.pl/ksiazka/5261826/smak-chwili"
+      "url": "https://lubimyczytac.pl/ksiazka/5261826/smak-chwili",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2607,7 +2371,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1174,
-      "url": "https://lubimyczytac.pl/ksiazka/5273088/jedna-jedyna"
+      "url": "https://lubimyczytac.pl/ksiazka/5273088/jedna-jedyna",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2618,7 +2383,8 @@
       "platforms": [],
       "season": null,
       "popularity": 5713,
-      "url": "https://lubimyczytac.pl/ksiazka/5279666/apartament"
+      "url": "https://lubimyczytac.pl/ksiazka/5279666/apartament",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2629,7 +2395,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1635,
-      "url": "https://lubimyczytac.pl/ksiazka/5278535/britt-marie-tu-byla"
+      "url": "https://lubimyczytac.pl/ksiazka/5278535/britt-marie-tu-byla",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2640,7 +2407,8 @@
       "platforms": [],
       "season": null,
       "popularity": 5674,
-      "url": "https://lubimyczytac.pl/ksiazka/5276980/neuromancer"
+      "url": "https://lubimyczytac.pl/ksiazka/5276980/neuromancer",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2651,7 +2419,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1073,
-      "url": "https://lubimyczytac.pl/ksiazka/5276070/orszak-smierci"
+      "url": "https://lubimyczytac.pl/ksiazka/5276070/orszak-smierci",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2662,7 +2431,8 @@
       "platforms": [],
       "season": null,
       "popularity": 2186,
-      "url": "https://lubimyczytac.pl/ksiazka/5273487/spiewaj-ogrody"
+      "url": "https://lubimyczytac.pl/ksiazka/5273487/spiewaj-ogrody",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2673,7 +2443,8 @@
       "platforms": [],
       "season": null,
       "popularity": 4525,
-      "url": "https://lubimyczytac.pl/ksiazka/5266886/holly"
+      "url": "https://lubimyczytac.pl/ksiazka/5266886/holly",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2684,7 +2455,8 @@
       "platforms": [],
       "season": null,
       "popularity": 7545,
-      "url": "https://lubimyczytac.pl/ksiazka/5267772/zlodziej-czasu"
+      "url": "https://lubimyczytac.pl/ksiazka/5267772/zlodziej-czasu",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2695,7 +2467,8 @@
       "platforms": [],
       "season": null,
       "popularity": 6880,
-      "url": "https://lubimyczytac.pl/ksiazka/5274846/wspomnienia-z-domu-umarlych"
+      "url": "https://lubimyczytac.pl/ksiazka/5274846/wspomnienia-z-domu-umarlych",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2706,7 +2479,8 @@
       "platforms": [],
       "season": null,
       "popularity": 15910,
-      "url": "https://lubimyczytac.pl/ksiazka/5269736/christine"
+      "url": "https://lubimyczytac.pl/ksiazka/5269736/christine",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2717,7 +2491,8 @@
       "platforms": [],
       "season": null,
       "popularity": 2352,
-      "url": "https://lubimyczytac.pl/ksiazka/5269737/nie-wymiekaj"
+      "url": "https://lubimyczytac.pl/ksiazka/5269737/nie-wymiekaj",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2728,7 +2503,8 @@
       "platforms": [],
       "season": null,
       "popularity": 3814,
-      "url": "https://lubimyczytac.pl/ksiazka/5278329/wyklety"
+      "url": "https://lubimyczytac.pl/ksiazka/5278329/wyklety",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2738,8 +2514,9 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 3301,
-      "url": "https://lubimyczytac.pl/ksiazka/5275349/ballada-o-ciotce-matyldzie"
+      "popularity": 3303,
+      "url": "https://lubimyczytac.pl/ksiazka/5275349/ballada-o-ciotce-matyldzie",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2750,7 +2527,8 @@
       "platforms": [],
       "season": null,
       "popularity": 5482,
-      "url": "https://lubimyczytac.pl/ksiazka/5279430/powroty-nad-rozlewiskiem"
+      "url": "https://lubimyczytac.pl/ksiazka/5279430/powroty-nad-rozlewiskiem",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2761,7 +2539,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1717,
-      "url": "https://lubimyczytac.pl/ksiazka/5270992/szarosc-miejskich-mgiel"
+      "url": "https://lubimyczytac.pl/ksiazka/5270992/szarosc-miejskich-mgiel",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2772,7 +2551,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1222,
-      "url": "https://lubimyczytac.pl/ksiazka/5277897/piekno-oddania"
+      "url": "https://lubimyczytac.pl/ksiazka/5277897/piekno-oddania",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2783,7 +2563,8 @@
       "platforms": [],
       "season": null,
       "popularity": 4991,
-      "url": "https://lubimyczytac.pl/ksiazka/5280544/do-trzech-razy-smierc"
+      "url": "https://lubimyczytac.pl/ksiazka/5280544/do-trzech-razy-smierc",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2805,7 +2586,8 @@
       "platforms": [],
       "season": null,
       "popularity": 3560,
-      "url": "https://lubimyczytac.pl/ksiazka/5279449/dziedzictwo-von-beckow"
+      "url": "https://lubimyczytac.pl/ksiazka/5279449/dziedzictwo-von-beckow",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2816,7 +2598,8 @@
       "platforms": [],
       "season": null,
       "popularity": 3249,
-      "url": "https://lubimyczytac.pl/ksiazka/5279603/purezento"
+      "url": "https://lubimyczytac.pl/ksiazka/5279603/purezento",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2827,7 +2610,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1811,
-      "url": "https://lubimyczytac.pl/ksiazka/5279667/serce-z-piernika"
+      "url": "https://lubimyczytac.pl/ksiazka/5279667/serce-z-piernika",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2838,7 +2622,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1133,
-      "url": "https://lubimyczytac.pl/ksiazka/5271143/totalna-magia"
+      "url": "https://lubimyczytac.pl/ksiazka/5271143/totalna-magia",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2849,7 +2634,8 @@
       "platforms": [],
       "season": null,
       "popularity": 4221,
-      "url": "https://lubimyczytac.pl/ksiazka/5270522/wierna-rzeka"
+      "url": "https://lubimyczytac.pl/ksiazka/5270522/wierna-rzeka",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2860,7 +2646,8 @@
       "platforms": [],
       "season": null,
       "popularity": 1739,
-      "url": "https://lubimyczytac.pl/ksiazka/5271144/zasady-magii"
+      "url": "https://lubimyczytac.pl/ksiazka/5271144/zasady-magii",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2871,7 +2658,8 @@
       "platforms": [],
       "season": null,
       "popularity": 3093,
-      "url": "https://lubimyczytac.pl/ksiazka/5278196/smierc-iwana-iljicza"
+      "url": "https://lubimyczytac.pl/ksiazka/5278196/smierc-iwana-iljicza",
+      "reissue": true
     },
     {
       "type": "book",
@@ -2882,7 +2670,339 @@
       "platforms": [],
       "season": null,
       "popularity": 15826,
-      "url": "https://lubimyczytac.pl/ksiazka/5254419/sniadanie-u-tiffany-ego"
+      "url": "https://lubimyczytac.pl/ksiazka/5254419/sniadanie-u-tiffany-ego",
+      "reissue": true
+    },
+    {
+      "type": "book",
+      "title": "Bleed The Vow",
+      "creator": "Emily Blackwood",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 0,
+      "url": "https://lubimyczytac.pl/ksiazka/5270939/bleed-the-vow"
+    },
+    {
+      "type": "book",
+      "title": "Boska komedia",
+      "creator": "Dante Alighieri",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 14511,
+      "url": "https://lubimyczytac.pl/ksiazka/5279785/boska-komedia",
+      "reissue": true
+    },
+    {
+      "type": "book",
+      "title": "Change of Hart",
+      "creator": "Bailey Hannah",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 18,
+      "url": "https://lubimyczytac.pl/ksiazka/5258101/change-of-hart"
+    },
+    {
+      "type": "book",
+      "title": "Cosmic Fates",
+      "creator": "G. Bailey",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 0,
+      "url": "https://lubimyczytac.pl/ksiazka/5239114/cosmic-fates"
+    },
+    {
+      "type": "book",
+      "title": "Dark lies",
+      "creator": "Lena Serkowska",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 5,
+      "url": "https://lubimyczytac.pl/ksiazka/5224556/dark-lies"
+    },
+    {
+      "type": "book",
+      "title": "Dzieci Nieba",
+      "creator": "Vernor Vinge",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 138,
+      "url": "https://lubimyczytac.pl/ksiazka/4945840/dzieci-nieba"
+    },
+    {
+      "type": "book",
+      "title": "Eternal Shadows",
+      "creator": "Wiktoria Larsson",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 12,
+      "url": "https://lubimyczytac.pl/ksiazka/5232865/eternal-shadows"
+    },
+    {
+      "type": "book",
+      "title": "Eternauta",
+      "creator": "Héctor Germán Oesterheld",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 26,
+      "url": "https://lubimyczytac.pl/ksiazka/5273900/eternauta"
+    },
+    {
+      "type": "book",
+      "title": "Grafiki fantastyczne Tadeusza Cieślewskiego syna",
+      "creator": "Katarzyna Urbańska",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 0,
+      "url": "https://lubimyczytac.pl/ksiazka/5279931/grafiki-fantastyczne-tadeusza-cieslewskiego-syna"
+    },
+    {
+      "type": "book",
+      "title": "Granice algorytmu. Etyczne wykorzystanie sztucznej inteligencji, narzędzi webowych i baz danych literatury w przygotowaniu prac dyplomowych",
+      "creator": "Dariusz Raś",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 0,
+      "url": "https://lubimyczytac.pl/ksiazka/5279179/granice-algorytmu-etyczne-wykorzystanie-sztucznej-inteligencji-narzedzi-webowych-i-baz-danych-literatury-w-przygotowaniu-prac-dyplomowych"
+    },
+    {
+      "type": "book",
+      "title": "Listy na wietrze",
+      "creator": "Helena Gleń",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 1,
+      "url": "https://lubimyczytac.pl/ksiazka/5277633/listy-na-wietrze"
+    },
+    {
+      "type": "book",
+      "title": "Menedżerska sztafeta. Jak rodzić liderów",
+      "creator": "Mariusz Poltorak",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 0,
+      "url": "https://lubimyczytac.pl/ksiazka/5280674/menedzerska-sztafeta-jak-rodzic-liderow"
+    },
+    {
+      "type": "book",
+      "title": "Nie dzwonię z call center. Dzwonię, żeby się spotkać",
+      "creator": "Mariusz Poltorak",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 0,
+      "url": "https://lubimyczytac.pl/ksiazka/5280675/nie-dzwonie-z-call-center-dzwonie-zeby-sie-spotkac"
+    },
+    {
+      "type": "book",
+      "title": "Novella about Rock",
+      "creator": "Brandon Sanderson",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 586,
+      "url": "https://lubimyczytac.pl/ksiazka/4967544/novella-about-rock"
+    },
+    {
+      "type": "book",
+      "title": "Okruchy - Przeistoczenie",
+      "creator": "Agnieszka Front",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 2,
+      "url": "https://lubimyczytac.pl/ksiazka/5231857/okruchy-przeistoczenie"
+    },
+    {
+      "type": "book",
+      "title": "Paint Me Like Your Dead Girls",
+      "creator": "Cynthia Murphy",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 4,
+      "url": "https://lubimyczytac.pl/ksiazka/5233120/paint-me-like-your-dead-girls"
+    },
+    {
+      "type": "book",
+      "title": "Past Master. Nine Hundred Grandmothers",
+      "creator": "R.A. Lafferty",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 117,
+      "url": "https://lubimyczytac.pl/ksiazka/298981/past-master-nine-hundred-grandmothers"
+    },
+    {
+      "type": "book",
+      "title": "Princess of Lies",
+      "creator": "Alyssa Pickering",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 1,
+      "url": "https://lubimyczytac.pl/ksiazka/5272380/princess-of-lies"
+    },
+    {
+      "type": "book",
+      "title": "Reportaż o Gostyninie",
+      "creator": "Paweł Reszka",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 14,
+      "url": "https://lubimyczytac.pl/ksiazka/5246908/reportaz-o-gostyninie"
+    },
+    {
+      "type": "book",
+      "title": "Set life",
+      "creator": "K. G. Wukla",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 118,
+      "url": "https://lubimyczytac.pl/ksiazka/5203995/set-life"
+    },
+    {
+      "type": "book",
+      "title": "Shaman King #28",
+      "creator": "Hiroyuki Takei",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 53,
+      "url": "https://lubimyczytac.pl/ksiazka/5280180/shaman-king-28"
+    },
+    {
+      "type": "book",
+      "title": "Sideshow",
+      "creator": "Sheri S. Tepper",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 71,
+      "url": "https://lubimyczytac.pl/ksiazka/4945283/sideshow"
+    },
+    {
+      "type": "book",
+      "title": "Sprzedażowa szachownica. Pięć ruchów sprzedaży do mata, które potwierdza nauka",
+      "creator": "Mariusz Poltorak",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 0,
+      "url": "https://lubimyczytac.pl/ksiazka/5280654/sprzedazowa-szachownica-piec-ruchow-sprzedazy-do-mata-ktore-potwierdza-nauka"
+    },
+    {
+      "type": "book",
+      "title": "Strażnicy Pereł. Tom I",
+      "creator": "Emil Rosiec",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 2,
+      "url": "https://lubimyczytac.pl/ksiazka/5277189/straznicy-perel-tom-i"
+    },
+    {
+      "type": "book",
+      "title": "Subtelne łowy",
+      "creator": "Ernst Jünger",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 10,
+      "url": "https://lubimyczytac.pl/ksiazka/5276669/subtelne-lowy"
+    },
+    {
+      "type": "book",
+      "title": "The Reckoning of Starlight",
+      "creator": "Samantha Amstutz",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 1,
+      "url": "https://lubimyczytac.pl/ksiazka/5243264/the-reckoning-of-starlight"
+    },
+    {
+      "type": "book",
+      "title": "Torchfire",
+      "creator": "Moira Buffini",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 5,
+      "url": "https://lubimyczytac.pl/ksiazka/5223232/torchfire"
+    },
+    {
+      "type": "book",
+      "title": "Unravel Me",
+      "creator": "Becka Mack",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 136,
+      "url": "https://lubimyczytac.pl/ksiazka/5238660/unravel-me"
+    },
+    {
+      "type": "book",
+      "title": "Zadomowiona. Danuta Mostwin pomiędzy Polską a Ameryką (1921-2010)",
+      "creator": "Beata Halicka",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 1,
+      "url": "https://lubimyczytac.pl/ksiazka/5277454/zadomowiona-danuta-mostwin-pomiedzy-polska-a-ameryka-1921-2010"
+    },
+    {
+      "type": "book",
+      "title": "Złodziej wspomnień osobistych",
+      "creator": "Adrian Zawadzki",
+      "date": null,
+      "month": null,
+      "platforms": [],
+      "season": null,
+      "popularity": 0,
+      "url": "https://lubimyczytac.pl/ksiazka/5268442/zlodziej-wspomnien-osobistych"
     }
   ],
   "errors": []

@@ -103,9 +103,18 @@ function chips(id, key, options) {
     const button = el("button", label);
     button.type = "button";
     button.setAttribute("aria-pressed", state[key] === value);
-    button.onclick = () => { state[key] = value; chips(id, key, options); render(); };
+    button.onclick = () => { state[key] = value; saveFilters(); chips(id, key, options); render(); };
     return button;
   }));
+}
+
+function saveFilters() {
+  const url = new URL(location.href);
+  for (const [name, value] of [["typ", state.type], ["miesiac", state.month]]) {
+    if (value) url.searchParams.set(name, value);
+    else url.searchParams.delete(name);
+  }
+  history.replaceState(history.state, "", url);
 }
 
 function card(item) {
@@ -180,6 +189,9 @@ async function load() {
 
   const months = [...new Set(items.map((i) => i.month).filter(Boolean))].sort();
   state.month = months.includes(today.slice(0, 7)) ? today.slice(0, 7) : months[0] ?? null;
+  const params = new URLSearchParams(location.search);
+  if (Object.hasOwn(TYPES, params.get("typ"))) state.type = params.get("typ");
+  if (months.includes(params.get("miesiac"))) state.month = params.get("miesiac");
   chips("months", "month", months.map((m) => [m, fmt(new Date(m + "-15T12:00"), { month: "long", year: "numeric" })]));
   chips("types", "type", [["", "Wszystko"], ...Object.entries(TYPES)]);
   $("q").oninput = render;

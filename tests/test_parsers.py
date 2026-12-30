@@ -61,14 +61,34 @@ class BooksTest(unittest.TestCase):
                          date(2012, 4, 24))
         self.assertIsNone(books.parse_first_release("<dl></dl>"))
 
-    def test_reissue_and_year_only(self):
+    def test_reissue_flag(self):
         card = {"title": "T", "creator": "", "popularity": 1, "url": "u"}
         old = books.book_item(card, date(2027, 1, 13), date(2018, 1, 24))
         self.assertIs(old["reissue"], True)
         self.assertNotIn("reissue", books.book_item(card, date(2027, 1, 13), date(2026, 3, 1)))
         self.assertNotIn("reissue", books.book_item(card, date(2027, 1, 13), None))
-        yearly = books.book_item(card, date(2026, 12, 31), None)
-        self.assertEqual((yearly["date"], yearly["month"]), (None, None))
+
+    def test_pick_fills_with_reissues_only_below_ten_new(self):
+        def entries(count, popularity, **extra):
+            return [{"popularity": popularity, **extra} for _ in range(count)]
+
+        reissues = entries(40, 100, reissue=True)
+        enough = books.pick(entries(10, 1) + reissues)
+        self.assertEqual((len(enough), any(i.get("reissue") for i in enough)), (10, False))
+        filled = books.pick(entries(9, 1) + reissues)
+        self.assertEqual((len(filled), sum(bool(i.get("reissue")) for i in filled)), (30, 21))
+        self.assertEqual(len(books.pick(entries(50, 1))), 30)
+
+    def test_best_skips_year_only(self):
+        class Fake(books.Catalog):
+            def page(self, n):
+                self.last_page = 1
+                return [{"url": "u", "title": "T", "creator": "", "popularity": 1}]
+
+            def release_date(self, url):
+                return date(2026, 12, 31)
+
+        self.assertEqual(Fake(None, WINDOW).best(WINDOW.today, WINDOW.current_end), [])
 
     def test_best_searches_pages_by_date(self):
         days = [date(2027, 6, 1), date(2027, 3, 1), date(2027, 1, 20), date(2027, 1, 2), date(2026, 12, 31)]

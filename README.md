@@ -18,7 +18,9 @@ Ręczne uruchomienie: **Actions → Aktualizuj premiery → Run workflow**.
 - Seriale bez programów informacyjnych, reality i talk-show (gatunki TMDB).
 - Książki: `"reissue": true`, gdy pierwsze wydanie (polskie, a bez niego pierwsze w ogóle)
   jest starsze o ponad rok; bez tego klucza w pozostałych.
-- Znany tylko rok (31.12 w lubimyczytac, sam rok w IGDB): `date` i `month` są `null`.
+- Gry ze znanym tylko rokiem: `date` i `month` są `null`.
+- Książki bez dokładnej daty (31.12 w lubimyczytac to sam rok) są pomijane. Na miesiąc: 30
+  najpopularniejszych nowości; gdy jest ich mniej niż 10, listę do 30 dopełniają wznowienia.
 - `date: null`, gdy dzień premiery nie jest znany; `month: null`, gdy nieznany jest też miesiąc
   (takie pozycje mają osobny limit 30).
 - Popularność: IGDB `hypes`, TMDB `popularity`, lubimyczytac liczba czytelników.

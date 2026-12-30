@@ -19,6 +19,7 @@ BASE = "https://lubimyczytac.pl"
 LIST_URL = BASE + "/book/standardFilteredDataPageContent"
 PER_PAGE = 30
 MAX_PAGES_PER_MONTH = 60
+MIN_NEW = 10  # poniżej tylu nowości w miesiącu lista jest dopełniana wznowieniami
 
 
 def parse_cards(html: str) -> list[dict]:
@@ -71,12 +72,20 @@ def year_only(day: date) -> bool:
 
 
 def book_item(card: dict, day: date, first: date | None) -> dict:
-    entry = item("book", card["title"], creator=card["creator"],
-                 day=None if year_only(day) else day,
+    entry = item("book", card["title"], creator=card["creator"], day=day,
                  popularity=card["popularity"], url=card["url"])
     if first and day - first > timedelta(days=365):
         entry["reissue"] = True
     return entry
+
+
+def pick(entries: list[dict]) -> list[dict]:
+    """Jeden miesiąc: 30 najpopularniejszych nowości; gdy jest ich mniej niż 10, reszta to wznowienia."""
+    ranked = sorted(entries, key=lambda i: -i["popularity"])
+    new = [i for i in ranked if not i.get("reissue")][:LIMIT]
+    if len(new) >= MIN_NEW:
+        return new
+    return new + [i for i in ranked if i.get("reissue")][:LIMIT - len(new)]
 
 
 class Catalog:
@@ -134,13 +143,16 @@ class Catalog:
         if last - first >= MAX_PAGES_PER_MONTH:
             raise SourceError("lubimyczytac: zbyt wiele stron dla jednego miesiąca")
         candidates = {c["url"]: c for n in range(first, last + 1) for c in self.page(n)}
-        result = []
+        result, new = [], 0
         for card in sorted(candidates.values(), key=lambda c: -c["popularity"]):
             day = self.release_date(card["url"])
-            if day and start <= day <= end:
-                result.append(book_item(card, day, self.first.get(card["url"])))
-                if len(result) >= LIMIT:
-                    break
+            if not day or year_only(day) or not start <= day <= end:
+                continue
+            entry = book_item(card, day, self.first.get(card["url"]))
+            result.append(entry)
+            new += not entry.get("reissue")
+            if new >= LIMIT:
+                break
         return result
 
 
@@ -158,4 +170,5 @@ def fetch(window: Window, previous: list[dict], client: PoliteClient | None = No
     second = window.current_end + timedelta(days=1)
     result = catalog.best(window.today, window.current_end) + catalog.best(second, window.end)
     known = {i["url"] for i in result}
-    return result + [i for i in released(previous, window) if i["url"] not in known]
+    result += [i for i in released(previous, window) if i["url"] not in known]
+    return [e for month in window.months for e in pick([i for i in result if i["month"] == month])]

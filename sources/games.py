@@ -7,7 +7,7 @@ from datetime import date, datetime, time, timedelta, timezone
 
 import requests
 
-from common import LIMIT, SourceError, Window, item
+from common import SourceError, Window, item
 
 MIN_HYPES = 5  # próg zainteresowania przed premierą
 GAME_TYPES = (0, 8)  # 0 = gra podstawowa, 8 = remake; bez DLC, portów i reedycji
@@ -32,7 +32,10 @@ def build_query(start: date, end: date) -> str:
 
 
 def release_precision(game: dict):
-    """(dzień, miesiąc) premiery; None, gdy znany tylko kwartał lub rok."""
+    """(dzień, miesiąc) premiery; (None, None), gdy znany tylko rok.
+
+    None, gdy znany tylko kwartał albo nic.
+    """
     first = game.get("first_release_date")
     humans = [r.get("human", "") for r in game.get("release_dates", []) if r.get("date") == first]
     for human in humans:
@@ -44,6 +47,9 @@ def release_precision(game: dict):
         m = re.fullmatch(r"([A-Z][a-z]{2}) (\d{4})", human)
         if m and m[1] in MONTH_NAMES:
             return None, f"{m[2]}-{MONTH_NAMES.index(m[1]) + 1:02d}"
+    # IGDB zapisuje sam rok jako 31.12 tego roku.
+    if any(re.fullmatch(r"\d{4}", human) for human in humans):
+        return None, None
     return None
 
 
@@ -90,5 +96,5 @@ def fetch(window: Window, previous: list[dict]) -> list[dict]:
     for start, end in ((window.start, window.current_end),
                        (window.current_end + timedelta(days=1), window.end)):
         games = _post("https://api.igdb.com/v4/games", headers=headers, data=build_query(start, end))
-        result.extend(parse_games(games)[:LIMIT])
+        result.extend(parse_games(games))  # limit na miesiąc nakłada select()
     return result

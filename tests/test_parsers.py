@@ -55,6 +55,21 @@ class BooksTest(unittest.TestCase):
         self.assertEqual(books.parse_release_date(load("lubimyczytac_book.html")), date(2029, 9, 30))
         self.assertIsNone(books.parse_release_date('{"@type":"Book","datePublished":""}'))
 
+    def test_first_release(self):
+        self.assertEqual(books.parse_first_release(load("lubimyczytac_dates.html")), date(2018, 1, 24))
+        self.assertEqual(books.parse_first_release("<dl><dt>Data 1. wydania:</dt><dd>2012-04-24</dd></dl>"),
+                         date(2012, 4, 24))
+        self.assertIsNone(books.parse_first_release("<dl></dl>"))
+
+    def test_reissue_and_year_only(self):
+        card = {"title": "T", "creator": "", "popularity": 1, "url": "u"}
+        old = books.book_item(card, date(2027, 1, 13), date(2018, 1, 24))
+        self.assertIs(old["reissue"], True)
+        self.assertNotIn("reissue", books.book_item(card, date(2027, 1, 13), date(2026, 3, 1)))
+        self.assertNotIn("reissue", books.book_item(card, date(2027, 1, 13), None))
+        yearly = books.book_item(card, date(2026, 12, 31), None)
+        self.assertEqual((yearly["date"], yearly["month"]), (None, None))
+
     def test_best_searches_pages_by_date(self):
         days = [date(2027, 6, 1), date(2027, 3, 1), date(2027, 1, 20), date(2027, 1, 2), date(2026, 12, 31)]
 
@@ -85,7 +100,9 @@ class GamesTest(unittest.TestCase):
                          ("2027-01-31", "2027-01", "Studio"))
         monthly, = games.parse_games([game("Jan 2027")])
         self.assertEqual((monthly["date"], monthly["month"]), (None, "2027-01"))
-        self.assertEqual(games.parse_games([game("Q1 2027"), game("2027"), game("TBD")]), [])
+        self.assertEqual(games.parse_games([game("Q1 2027"), game("TBD")]), [])
+        yearly, = games.parse_games([game("2027")])
+        self.assertEqual((yearly["date"], yearly["month"]), (None, None))
 
     def test_query_excludes_dlc_and_editions(self):
         query = games.build_query(WINDOW.start, WINDOW.end)

@@ -49,12 +49,43 @@ def parse_release_date(html: str) -> date | None:
         return None
 
 
+def parse_first_release(html: str) -> date | None:
+    """Data pierwszego wydania: polskiego, a gdy strona go nie podaje, w ogóle."""
+    soup = BeautifulSoup(html, "html.parser")
+    fields = {}
+    for term in soup.find_all("dt"):
+        value = term.find_next_sibling("dd")
+        if value:
+            fields[term.get_text(" ", strip=True).rstrip(":")] = value.get_text(strip=True)
+    for label in ("Data 1. wyd. pol.", "Data 1. wydania"):
+        try:
+            return date.fromisoformat(fields[label])
+        except (KeyError, ValueError):
+            continue
+    return None
+
+
+def year_only(day: date) -> bool:
+    """31.12 to w lubimyczytac wypełniacz: znany jest tylko rok."""
+    return (day.month, day.day) == (12, 31)
+
+
+def book_item(card: dict, day: date, first: date | None) -> dict:
+    entry = item("book", card["title"], creator=card["creator"],
+                 day=None if year_only(day) else day,
+                 popularity=card["popularity"], url=card["url"])
+    if first and day - first > timedelta(days=365):
+        entry["reissue"] = True
+    return entry
+
+
 class Catalog:
     def __init__(self, client: PoliteClient, window: Window):
         self.client = client
         self.years = sorted({window.start.year, window.end.year})
         self.pages: dict[int, list[dict]] = {}
         self.dates: dict[str, date | None] = {}
+        self.first: dict[str, date | None] = {}
         self.last_page = 1
 
     def page(self, number: int) -> list[dict]:
@@ -77,7 +108,9 @@ class Catalog:
 
     def release_date(self, url: str) -> date | None:
         if url not in self.dates:
-            self.dates[url] = parse_release_date(self.client.text(url))
+            html = self.client.text(url)
+            self.dates[url] = parse_release_date(html)
+            self.first[url] = parse_first_release(html)
         return self.dates[url]
 
     def first_page_reaching(self, limit: date) -> int:
@@ -105,8 +138,7 @@ class Catalog:
         for card in sorted(candidates.values(), key=lambda c: -c["popularity"]):
             day = self.release_date(card["url"])
             if day and start <= day <= end:
-                result.append(item("book", card["title"], creator=card["creator"], day=day,
-                                   popularity=card["popularity"], url=card["url"]))
+                result.append(book_item(card, day, self.first.get(card["url"])))
                 if len(result) >= LIMIT:
                     break
         return result
@@ -116,7 +148,8 @@ def released(previous: list[dict], window: Window) -> list[dict]:
     """Książki już wydane w tym miesiącu znikają z zapowiedzi: zachowujemy je."""
     return [
         i for i in previous
-        if i["date"] and window.start.isoformat() <= i["date"] <= window.today.isoformat()
+        if i["date"] and not i["date"].endswith("-12-31")
+        and window.start.isoformat() <= i["date"] <= window.today.isoformat()
     ]
 
 

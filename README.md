@@ -16,6 +16,9 @@ Ręczne uruchomienie: **Actions → Aktualizuj premiery → Run workflow**.
 
 - Maks. 30 pozycji na kategorię i miesiąc: najpopularniejsze, potem po dacie.
 - Seriale bez programów informacyjnych, reality i talk-show (gatunki TMDB).
+- Książki: `"reissue": true`, gdy pierwsze wydanie (polskie, a bez niego pierwsze w ogóle)
+  jest starsze o ponad rok; bez tego klucza w pozostałych.
+- Znany tylko rok (31.12 w lubimyczytac, sam rok w IGDB): `date` i `month` są `null`.
 - `date: null`, gdy dzień premiery nie jest znany; `month: null`, gdy nieznany jest też miesiąc
   (takie pozycje mają osobny limit 30).
 - Popularność: IGDB `hypes`, TMDB `popularity`, lubimyczytac liczba czytelników.

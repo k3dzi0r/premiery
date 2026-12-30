@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premiery</title>
+<meta name="description" content="Premiery gier, filmów, seriali, audiobooków i książek na ten i następny miesiąc.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗓️</text></svg>">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f6f5f2, #111216);
+  --card: light-dark(#fff, #1a1c22);
+  --text: light-dark(#1b1c20, #ecedf0);
+  --muted: light-dark(#65676f, #9a9ca6);
+  --line: light-dark(#e4e2dc, #2a2d36);
+  --accent: light-dark(#4f46e5, #a5a0ff);
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, sans-serif; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+header { padding: 40px 0 16px; }
+h1 { font-size: clamp(28px, 5vw, 40px); letter-spacing: -.02em; }
+.sub, footer, .meta { color: var(--muted); }
+.bar { position: sticky; top: 0; z-index: 1; background: var(--bg); border-bottom: 1px solid var(--line); padding: 10px 0; }
+.bar .wrap { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.group { display: flex; flex-wrap: wrap; gap: 6px; }
+button, input, select { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; }
+button { cursor: pointer; }
+button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+input { flex: 1; min-width: 180px; }
+h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .06em; margin: 28px 0 10px; color: var(--muted); }
+h2.today { color: var(--accent); }
+ul { list-style: none; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+li { display: flex; gap: 12px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 10px; padding: 12px 14px; overflow-wrap: anywhere; }
+li a { color: inherit; font-weight: 600; text-decoration: none; }
+li a:hover { text-decoration: underline; }
+.cover { flex: none; width: 64px; height: 96px; border-radius: 6px; background: var(--line); overflow: hidden; }
+.cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+[data-type="audiobook"] .cover { height: 64px; }
+.body { min-width: 0; }
+.meta { font-size: 13px; margin-top: 2px; }
+.kind { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--c); }
+[data-type="game"] { --c: light-dark(#15803d, #4ade80); }
+[data-type="movie"] { --c: light-dark(#b91c1c, #f87171); }
+[data-type="series"] { --c: light-dark(#1d4ed8, #60a5fa); }
+[data-type="audiobook"] { --c: light-dark(#a16207, #facc15); }
+[data-type="book"] { --c: light-dark(#7e22ce, #c084fc); }
+.notice { margin-top: 20px; color: var(--muted); }
+footer { font-size: 13px; padding: 40px 0; }
+footer a { color: inherit; }
+/* Na telefonie filtry zajęłyby jedną trzecią ekranu, więc nie są przyklejone. */
+@media (max-width: 700px) { .bar { position: static; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Premiery</h1>
+  <p class="sub" id="updated">Ładowanie…</p>
+</header>
+<nav class="bar" aria-label="Filtry">
+  <div class="wrap">
+    <div class="group" id="months"></div>
+    <div class="group" id="types"></div>
+    <input type="search" id="q" placeholder="Szukaj tytułu, twórcy, platformy…" aria-label="Szukaj">
+    <select id="sort" aria-label="Sortowanie">
+      <option value="date">Po dacie</option>
+      <option value="popularity">Popularne</option>
+    </select>
+  </div>
+</nav>
+<main class="wrap" id="list" aria-live="polite"></main>
+<footer class="wrap">
+  <p>Dane: <a href="https://www.igdb.com">IGDB</a>, <a href="https://www.themoviedb.org">TMDB</a>,
+  <a href="https://audioteka.com">Audioteka</a>, <a href="https://lubimyczytac.pl">lubimyczytac.pl</a>.
+  <a href="https://github.com/k3dzi0r/premiery">Kod na GitHubie</a>.</p>
+  <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+</footer>
+<script>
+"use strict";
+// Na Pages czytamy z raw: commit bota (GITHUB_TOKEN) nie przebudowuje strony.
+const DATA = location.hostname.endsWith(".github.io")
+  ? "https://raw.githubusercontent.com/k3dzi0r/premiery/main/premiery.json"
+  : "premiery.json";
+const TYPES = { game: "Gry", movie: "Filmy", series: "Seriale", audiobook: "Audiobooki", book: "Książki" };
+const KIND = { game: "Gra", movie: "Film", series: "Serial", audiobook: "Audiobook", book: "Książka" };
+const $ = (id) => document.getElementById(id);
+const fmt = (date, options) => new Intl.DateTimeFormat("pl-PL", { timeZone: "Europe/Warsaw", ...options }).format(date);
+const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Warsaw" }).format(new Date());
+const state = { month: "", type: "" };
+let items = [];
+
+function el(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function chips(id, key, options) {
+  $(id).replaceChildren(...options.map(([value, label]) => {
+    const button = el("button", label);
+    button.type = "button";
+    button.setAttribute("aria-pressed", state[key] === value);
+    button.onclick = () => { state[key] = value; chips(id, key, options); render(); };
+    return button;
+  }));
+}
+
+function card(item) {
+  const li = el("li");
+  li.dataset.type = item.type;
+  const cover = el("div", "", "cover");
+  if (/^https:\/\//.test(item.cover)) {
+    const img = el("img");
+    Object.assign(img, { alt: "", loading: "lazy", referrerPolicy: "no-referrer", src: item.cover });
+    img.onerror = () => img.remove();
+    cover.append(img);
+  }
+  const body = el("div", "", "body");
+  li.append(cover, body);
+  body.append(el("div", KIND[item.type] + (item.reissue ? " · wznowienie" : ""), "kind"));
+  const title = el(/^https?:\/\//.test(item.url) ? "a" : "strong", item.title);
+  if (title.tagName === "A") Object.assign(title, { href: item.url, target: "_blank", rel: "noopener" });
+  body.append(title);
+  const season = item.season ? `sezon ${item.season}` : "";
+  const date = $("sort").value === "popularity" && item.date ? fmt(new Date(item.date + "T12:00"), { day: "numeric", month: "long" }) : "";
+  for (const line of [[date, item.creator, season].filter(Boolean).join(" · "), item.platforms.join(", ")]) {
+    if (line) body.append(el("div", line, "meta"));
+  }
+  return li;
+}
+
+function heading(date) {
+  if (!date) return "Termin nieznany";
+  const label = fmt(new Date(date + "T12:00"), { weekday: "long", day: "numeric", month: "long" });
+  return date === today ? `Dziś · ${label}` : label;
+}
+
+function render() {
+  const query = $("q").value.trim().toLocaleLowerCase("pl");
+  const found = items.filter((i) =>
+    (i.month === state.month || i.month === null) &&
+    (!state.type || i.type === state.type) &&
+    (!query || [i.title, i.creator, ...i.platforms].join(" ").toLocaleLowerCase("pl").includes(query)));
+
+  const groups = new Map();
+  if ($("sort").value === "popularity") {
+    // Miary popularności różnią się między źródłami, więc ranking jest w obrębie kategorii.
+    for (const type of Object.keys(TYPES)) {
+      const group = found.filter((i) => i.type === type).sort((a, b) => b.popularity - a.popularity);
+      if (group.length) groups.set(TYPES[type], group);
+    }
+  } else {
+    found.sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999") || a.title.localeCompare(b.title, "pl"));
+    for (const item of found) {
+      const key = heading(item.date);
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(item);
+    }
+  }
+
+  const nodes = [];
+  for (const [label, group] of groups) {
+    const list = el("ul");
+    list.append(...group.map(card));
+    nodes.push(el("h2", label, label.startsWith("Dziś") ? "today" : ""), list);
+  }
+  $("list").replaceChildren(...(nodes.length ? nodes : [el("p", "Nic nie pasuje do filtrów.", "notice")]));
+}
+
+async function load() {
+  const response = await fetch(DATA, { cache: "no-cache" });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const data = await response.json();
+  items = data.items;
+  $("updated").textContent = "Aktualizacja: " + fmt(new Date(data.updated), { dateStyle: "long", timeStyle: "short" });
+  if (data.errors.length) $("updated").textContent += " · część źródeł chwilowo nieodświeżona";
+
+  const months = [...new Set(items.map((i) => i.month).filter(Boolean))].sort();
+  state.month = months.includes(today.slice(0, 7)) ? today.slice(0, 7) : months[0] ?? null;
+  chips("months", "month", months.map((m) => [m, fmt(new Date(m + "-15T12:00"), { month: "long", year: "numeric" })]));
+  chips("types", "type", [["", "Wszystko"], ...Object.entries(TYPES)]);
+  $("q").oninput = render;
+  $("sort").onchange = render;
+  render();
+}
+
+load().catch((error) => { $("updated").textContent = `Nie udało się wczytać danych (${error.message}).`; });
+</script>
+</body>
+</html>

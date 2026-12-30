@@ -21,7 +21,7 @@ def _timestamp(day: date) -> int:
 def build_query(start: date, end: date) -> str:
     types = ",".join(map(str, GAME_TYPES))
     return (
-        "fields name,url,hypes,first_release_date,platforms.name,"
+        "fields name,url,hypes,first_release_date,platforms.name,cover.image_id,"
         "release_dates.date,release_dates.human,"
         "involved_companies.developer,involved_companies.company.name; "
         f"where first_release_date >= {_timestamp(start)} "
@@ -64,10 +64,12 @@ def parse_games(games: list[dict]) -> list[dict]:
             c["company"]["name"] for c in game.get("involved_companies", [])
             if c.get("developer") and c.get("company")
         ]
+        image = (game.get("cover") or {}).get("image_id")
         result.append(item(
             "game", game["name"], creator=", ".join(developers), day=day, month=month,
             platforms=[p["name"] for p in game.get("platforms", [])],
             popularity=game.get("hypes", 0), url=game.get("url", ""),
+            cover=f"https://images.igdb.com/igdb/image/upload/t_cover_big/{image}.jpg" if image else "",
         ))
     return result
 

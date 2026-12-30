@@ -36,7 +36,7 @@ class Window:
 
 
 def item(type_, title, *, creator="", day=None, month=None, platforms=(),
-         season=None, popularity=0, url=""):
+         season=None, popularity=0, url="", cover=""):
     if isinstance(day, date):
         day = day.isoformat()
     return {
@@ -49,6 +49,7 @@ def item(type_, title, *, creator="", day=None, month=None, platforms=(),
         "season": season,
         "popularity": popularity,
         "url": url,
+        "cover": cover,
     }
 
 

@@ -30,11 +30,14 @@ def parse_cards(html: str) -> list[dict]:
         if not title or not title["href"].startswith("/ksiazka/"):
             continue
         readers = card.select_one(".book-card__readers .book-card__highlighted")
+        image = card.select_one("img.book-card__cover-image")
+        cover = image.get("src", "") if image else ""
         result.append({
             "title": title.get_text(strip=True),
             "creator": ", ".join(a.get_text(strip=True) for a in card.select(".book-card__author a")),
             "url": urljoin(BASE, title["href"]),
             "popularity": int(re.sub(r"\D", "", readers.get_text()) or 0) if readers else 0,
+            "cover": "" if "default-book" in cover else cover,
         })
     return result
 
@@ -73,7 +76,7 @@ def year_only(day: date) -> bool:
 
 def book_item(card: dict, day: date, first: date | None) -> dict:
     entry = item("book", card["title"], creator=card["creator"], day=day,
-                 popularity=card["popularity"], url=card["url"])
+                 popularity=card["popularity"], url=card["url"], cover=card.get("cover", ""))
     if first and day - first > timedelta(days=365):
         entry["reissue"] = True
     return entry

@@ -24,11 +24,13 @@ def parse_list(html: str) -> list[dict]:
         link = card.select_one('a[href*="/audiobook/"]')
         title = card.select_one('[class*="teaser_title"]')
         author = card.select_one('[class*="teaser_author"]')
+        image = card.select_one('img[class*="teaser_coverImage"]')
         if link and title:
             result.append({
                 "title": title.get_text(strip=True),
                 "creator": author.get_text(strip=True) if author else "",
                 "url": urljoin(LIST_URL, link["href"]),
+                "cover": image.get("src", "") if image else "",
             })
     return result
 
@@ -83,5 +85,5 @@ def fetch(window: Window, previous: list[dict], client: PoliteClient | None = No
         if month and month not in window.months:
             continue
         result.append(item("audiobook", card["title"], creator=card["creator"],
-                           day=day, month=month, url=card["url"]))
+                           day=day, month=month, url=card["url"], cover=card["cover"]))
     return result

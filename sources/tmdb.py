@@ -43,6 +43,10 @@ def discover(path: str, **params):
             return
 
 
+def poster(path: str | None) -> str:
+    return f"https://image.tmdb.org/t/p/w342{path}" if path else ""
+
+
 def pl_release_date(details: dict) -> date | None:
     """Pierwsza premiera kinowa w PL (typ 2 = limitowana, 3 = szeroka)."""
     days = []
@@ -65,6 +69,7 @@ def movie_item(details: dict, window: Window):
         "movie", details["title"], creator=", ".join(directors), day=day,
         popularity=details.get("popularity", 0),
         url=f"https://www.themoviedb.org/movie/{details['id']}",
+        cover=poster(details.get("poster_path")),
     )
 
 
@@ -88,6 +93,7 @@ def series_items(details: dict, window: Window) -> list[dict]:
                 day=day, platforms=platforms, season=number,
                 popularity=details.get("popularity", 0),
                 url=f"https://www.themoviedb.org/tv/{details['id']}/season/{number}",
+                cover=poster(season.get("poster_path") or details.get("poster_path")),
             ))
     return result
 

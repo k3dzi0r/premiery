@@ -3,6 +3,8 @@
 Premiery gier, filmów, seriali, audiobooków i książek na bieżący i następny miesiąc
 (strefa `Europe/Warsaw`). GitHub Actions odświeża dane raz dziennie rano.
 
+Strona: <https://k3dzi0r.github.io/premiery/> (`index.html`, GitHub Pages z gałęzi `main`).
+
 Dane: `https://raw.githubusercontent.com/k3dzi0r/premiery/main/premiery.json`
 
 Ręczne uruchomienie: **Actions → Aktualizuj premiery → Run workflow**.

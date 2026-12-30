@@ -111,6 +111,9 @@ class TmdbTest(unittest.TestCase):
                                {"season_number": 2, "air_date": "2027-01-15"}]}
         found, = tmdb.series_items(details, WINDOW)
         self.assertEqual((found["season"], found["date"], found["platforms"]), (2, "2027-01-15", ["Netflix"]))
+        details["genres"] = [{"id": 10767}]
+        self.assertEqual(tmdb.series_items(details, WINDOW), [])
+        details["genres"] = []
         details["watch/providers"] = {}
         self.assertEqual(tmdb.series_items(details, WINDOW), [])
 

@@ -14,6 +14,7 @@ MAX_PAGES = 10
 # Sieci platform dostępnych w PL: zapowiadane sezony często nie mają jeszcze
 # przypisanego dostawcy. Netflix, Prime Video, Disney+, Apple TV+, HBO, Max.
 PL_NETWORKS = {213, 1024, 2739, 2552, 49, 3186}
+SKIP_GENRES = {10763, 10764, 10767}  # News, Reality, Talk
 
 
 def get(path: str, **params):
@@ -72,7 +73,7 @@ def series_items(details: dict, window: Window) -> list[dict]:
     platforms = [p["provider_name"] for p in providers.get("flatrate", [])]
     if not platforms:
         platforms = [n["name"] for n in details.get("networks", []) if n["id"] in PL_NETWORKS]
-    if not platforms:
+    if not platforms or SKIP_GENRES & {g["id"] for g in details.get("genres", [])}:
         return []
     result = []
     for season in details.get("seasons", []):
@@ -120,6 +121,7 @@ def fetch_series(window: Window, previous: list[dict]) -> list[dict]:
             found = 0
             for show in discover("/discover/tv", **query, **{
                 "air_date.gte": start.isoformat(), "air_date.lte": end.isoformat(),
+                "without_genres": ",".join(map(str, sorted(SKIP_GENRES))),
             }):
                 if show["id"] not in seen:
                     details = get(f"/tv/{show['id']}", language="pl-PL",

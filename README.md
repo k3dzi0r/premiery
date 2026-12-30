@@ -15,6 +15,7 @@ Ręczne uruchomienie: **Actions → Aktualizuj premiery → Run workflow**.
 ## Zasady
 
 - Maks. 30 pozycji na kategorię i miesiąc: najpopularniejsze, potem po dacie.
+- Seriale bez programów informacyjnych, reality i talk-show (gatunki TMDB).
 - `date: null`, gdy dzień premiery nie jest znany; `month: null`, gdy nieznany jest też miesiąc
   (takie pozycje mają osobny limit 30).
 - Popularność: IGDB `hypes`, TMDB `popularity`, lubimyczytac liczba czytelników.

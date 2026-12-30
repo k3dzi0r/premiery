@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:22:12+01:00",
+  "updated": "2026-12-30T08:37:24+01:00",
   "items": [
     {
       "type": "game",
@@ -1439,19 +1439,6 @@
     },
     {
       "type": "series",
-      "title": "Selling Sunset",
-      "creator": "Adam DiVello",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 10,
-      "popularity": 20.0415,
-      "url": "https://www.themoviedb.org/tv/87826/season/10"
-    },
-    {
-      "type": "series",
       "title": "Dar",
       "creator": "Kim Tae-gyu, 함승훈",
       "date": "2026-12-05",
@@ -1489,6 +1476,19 @@
       "season": 7,
       "popularity": 37.2142,
       "url": "https://www.themoviedb.org/tv/72748/season/7"
+    },
+    {
+      "type": "series",
+      "title": "Ranczo",
+      "creator": "",
+      "date": "2026-12-06",
+      "month": "2026-12",
+      "platforms": [
+        "Netflix"
+      ],
+      "season": 11,
+      "popularity": 15.7698,
+      "url": "https://www.themoviedb.org/tv/33587/season/11"
     },
     {
       "type": "series",
@@ -1544,6 +1544,20 @@
     },
     {
       "type": "series",
+      "title": "TIMBERLAKE",
+      "creator": "",
+      "date": "2026-12-10",
+      "month": "2026-12",
+      "platforms": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ],
+      "season": 1,
+      "popularity": 15.4702,
+      "url": "https://www.themoviedb.org/tv/343253/season/1"
+    },
+    {
+      "type": "series",
       "title": "Czas splendoru",
       "creator": "노희경, 이윤정",
       "date": "2026-12-11",
@@ -1567,19 +1581,6 @@
       "season": 1,
       "popularity": 1446.0752,
       "url": "https://www.themoviedb.org/tv/337372/season/1"
-    },
-    {
-      "type": "series",
-      "title": "Beast Games",
-      "creator": "Jimmy Donaldson, Tyler Conklin, Sean Klitzner, Mack Hopkins",
-      "date": "2026-12-16",
-      "month": "2026-12",
-      "platforms": [
-        "Amazon Prime Video"
-      ],
-      "season": 3,
-      "popularity": 35.2179,
-      "url": "https://www.themoviedb.org/tv/249522/season/3"
     },
     {
       "type": "series",
@@ -1714,6 +1715,19 @@
     },
     {
       "type": "series",
+      "title": "スピリットサークル",
+      "creator": "",
+      "date": "2026-12-27",
+      "month": "2026-12",
+      "platforms": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "season": 1,
+      "popularity": 15.5128,
+      "url": "https://www.themoviedb.org/tv/341099/season/1"
+    },
+    {
+      "type": "series",
       "title": "Czarownice Mayfair",
       "creator": "Esta Spalding, Michelle Ashford",
       "date": "2026-12-30",
@@ -1728,30 +1742,16 @@
     },
     {
       "type": "series",
-      "title": "Wyprawa w nieznane",
-      "creator": "",
-      "date": "2026-12-30",
-      "month": "2026-12",
-      "platforms": [
-        "Player",
-        "HBO Max"
-      ],
-      "season": 19,
-      "popularity": 16.3174,
-      "url": "https://www.themoviedb.org/tv/61833/season/19"
-    },
-    {
-      "type": "series",
-      "title": "WWE Friday Night SmackDown",
-      "creator": "Vince McMahon",
+      "title": "Czarny śnieg",
+      "creator": "Lucas Taylor",
       "date": "2027-01-01",
       "month": "2027-01",
       "platforms": [
-        "Netflix"
+        "CDA Premium"
       ],
-      "season": 29,
-      "popularity": 37.2948,
-      "url": "https://www.themoviedb.org/tv/1549/season/29"
+      "season": 3,
+      "popularity": 13.3559,
+      "url": "https://www.themoviedb.org/tv/210178/season/3"
     },
     {
       "type": "series",
@@ -1770,19 +1770,6 @@
     },
     {
       "type": "series",
-      "title": "Raw",
-      "creator": "Vince McMahon",
-      "date": "2027-01-03",
-      "month": "2027-01",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 35,
-      "popularity": 158.1895,
-      "url": "https://www.themoviedb.org/tv/4656/season/35"
-    },
-    {
-      "type": "series",
       "title": "Milczący świadek",
       "creator": "Nigel McCrery",
       "date": "2027-01-04",
@@ -1794,19 +1781,6 @@
       "season": 30,
       "popularity": 50.2097,
       "url": "https://www.themoviedb.org/tv/2750/season/30"
-    },
-    {
-      "type": "series",
-      "title": "Watch What Happens Live with Andy Cohen",
-      "creator": "Andy Cohen",
-      "date": "2027-01-04",
-      "month": "2027-01",
-      "platforms": [
-        "Hayu Amazon Channel"
-      ],
-      "season": 24,
-      "popularity": 197.8229,
-      "url": "https://www.themoviedb.org/tv/22980/season/24"
     },
     {
       "type": "series",
@@ -1823,29 +1797,17 @@
     },
     {
       "type": "series",
-      "title": "Kulinarna walka klas",
-      "creator": "김학민, 김은지",
+      "title": "Marriage Toxin",
+      "creator": "",
       "date": "2027-01-05",
       "month": "2027-01",
       "platforms": [
-        "Netflix"
+        "Crunchyroll",
+        "Crunchyroll Amazon Channel"
       ],
-      "season": 3,
-      "popularity": 20.9132,
-      "url": "https://www.themoviedb.org/tv/245684/season/3"
-    },
-    {
-      "type": "series",
-      "title": "WWE NXT",
-      "creator": "Paul Levesque, Vince McMahon",
-      "date": "2027-01-05",
-      "month": "2027-01",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 21,
-      "popularity": 65.5086,
-      "url": "https://www.themoviedb.org/tv/31991/season/21"
+      "season": 2,
+      "popularity": 13.5043,
+      "url": "https://www.themoviedb.org/tv/301944/season/2"
     },
     {
       "type": "series",
@@ -1860,6 +1822,46 @@
       "season": 5,
       "popularity": 70.5153,
       "url": "https://www.themoviedb.org/tv/208569/season/5"
+    },
+    {
+      "type": "series",
+      "title": "Na wysokich obrotach",
+      "creator": "Julie Thacker, Mike Scully",
+      "date": "2027-01-06",
+      "month": "2027-01",
+      "platforms": [
+        "Disney Plus"
+      ],
+      "season": 3,
+      "popularity": 12.655,
+      "url": "https://www.themoviedb.org/tv/260471/season/3"
+    },
+    {
+      "type": "series",
+      "title": "Patience",
+      "creator": "Matt Baker",
+      "date": "2027-01-06",
+      "month": "2027-01",
+      "platforms": [
+        "CANAL+",
+        "CDA Premium"
+      ],
+      "season": 3,
+      "popularity": 15.9383,
+      "url": "https://www.themoviedb.org/tv/279603/season/3"
+    },
+    {
+      "type": "series",
+      "title": "Poszukiwany",
+      "creator": "George Kay",
+      "date": "2027-01-06",
+      "month": "2027-01",
+      "platforms": [
+        "Apple TV"
+      ],
+      "season": 1,
+      "popularity": 12.2534,
+      "url": "https://www.themoviedb.org/tv/290825/season/1"
     },
     {
       "type": "series",
@@ -1902,19 +1904,6 @@
       "season": 3,
       "popularity": 90.5961,
       "url": "https://www.themoviedb.org/tv/250307/season/3"
-    },
-    {
-      "type": "series",
-      "title": "RuPaul's Drag Race",
-      "creator": "RuPaul, Fenton Bailey, Randy Barbato",
-      "date": "2027-01-08",
-      "month": "2027-01",
-      "platforms": [
-        "WOW Presents Plus"
-      ],
-      "season": 19,
-      "popularity": 59.0705,
-      "url": "https://www.themoviedb.org/tv/8514/season/19"
     },
     {
       "type": "series",
@@ -2025,6 +2014,20 @@
     },
     {
       "type": "series",
+      "title": "Ookami to Koushinryou Merchant Meets the Wise Wolf",
+      "creator": "",
+      "date": "2027-01-14",
+      "month": "2027-01",
+      "platforms": [
+        "Crunchyroll",
+        "Crunchyroll Amazon Channel"
+      ],
+      "season": 2,
+      "popularity": 16.1797,
+      "url": "https://www.themoviedb.org/tv/229676/season/2"
+    },
+    {
+      "type": "series",
       "title": "Burmistrz Kingstown",
       "creator": "Hugh Dillon, Taylor Sheridan",
       "date": "2027-01-15",
@@ -2036,19 +2039,6 @@
       "season": 5,
       "popularity": 47.7902,
       "url": "https://www.themoviedb.org/tv/97951/season/5"
-    },
-    {
-      "type": "series",
-      "title": "Real Time with Bill Maher",
-      "creator": "",
-      "date": "2027-01-15",
-      "month": "2027-01",
-      "platforms": [
-        "HBO"
-      ],
-      "season": 25,
-      "popularity": 75.5942,
-      "url": "https://www.themoviedb.org/tv/4419/season/25"
     },
     {
       "type": "series",
@@ -2128,6 +2118,19 @@
       "season": 3,
       "popularity": 32.3554,
       "url": "https://www.themoviedb.org/tv/226174/season/3"
+    },
+    {
+      "type": "series",
+      "title": "Częste skutki uboczne",
+      "creator": "Joseph Bennett, Steve Hely",
+      "date": "2027-01-24",
+      "month": "2027-01",
+      "platforms": [
+        "HBO Max"
+      ],
+      "season": 2,
+      "popularity": 17.3456,
+      "url": "https://www.themoviedb.org/tv/228878/season/2"
     },
     {
       "type": "series",

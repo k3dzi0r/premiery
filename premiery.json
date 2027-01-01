@@ -1,466 +1,6 @@
 {
-  "updated": "2026-12-31T13:27:06+01:00",
+  "updated": "2027-01-01T13:58:33+01:00",
   "items": [
-    {
-      "type": "game",
-      "title": "Hela: Of Mice & Magic",
-      "creator": "Windup Games",
-      "date": "2026-12-01",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "Nintendo Switch 2",
-        "PC (Microsoft Windows)",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 53,
-      "url": "https://www.igdb.com/games/hela-of-mice-and-magic",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Apple Crumble",
-      "creator": "Happy Broccoli Games",
-      "date": "2026-12-02",
-      "month": "2026-12",
-      "platforms": [
-        "Linux",
-        "PC (Microsoft Windows)",
-        "Mac"
-      ],
-      "season": null,
-      "popularity": 6,
-      "url": "https://www.igdb.com/games/apple-crumble",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6nw.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Blind Descent",
-      "creator": "Pokuch",
-      "date": "2026-12-02",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 9,
-      "url": "https://www.igdb.com/games/blind-descent",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coanaq.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Dinghai: The Ocean Pillar",
-      "creator": "",
-      "date": "2026-12-03",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 8,
-      "url": "https://www.igdb.com/games/dinghai-the-ocean-pillar",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6vr.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Dragon Quest Monsters: The Withered World",
-      "creator": "Tose, Square Enix Creative Studio 4",
-      "date": "2026-12-03",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "Nintendo Switch 2",
-        "PC (Microsoft Windows)",
-        "PlayStation 5",
-        "Nintendo Switch"
-      ],
-      "season": null,
-      "popularity": 8,
-      "url": "https://www.igdb.com/games/dragon-quest-monsters-the-withered-world",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coctri.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Edge of Memories",
-      "creator": "Midgar Studio",
-      "date": "2026-12-03",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 19,
-      "url": "https://www.igdb.com/games/edge-of-memories",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9gem.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Hunger",
-      "creator": "GOOD FUN CORPORATION",
-      "date": "2026-12-03",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 27,
-      "url": "https://www.igdb.com/games/hunger--2",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qn0.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Rayman Legends Retold",
-      "creator": "Ubisoft Montpellier, Ubisoft Milan",
-      "date": "2026-12-03",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "Nintendo Switch 2",
-        "PC (Microsoft Windows)",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 66,
-      "url": "https://www.igdb.com/games/rayman-legends-retold",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc5tb.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Waltz and Jam",
-      "creator": "Flyway Games",
-      "date": "2026-12-03",
-      "month": "2026-12",
-      "platforms": [
-        "Nintendo Switch 2",
-        "PC (Microsoft Windows)",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 6,
-      "url": "https://www.igdb.com/games/waltz-and-jam",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0pb.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Warhammer 40,000: Dawn of War IV",
-      "creator": "KING Art",
-      "date": "2026-12-03",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 38,
-      "url": "https://www.igdb.com/games/warhammer-40000-dawn-of-war-iv",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaxx.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Football Story",
-      "creator": "fructus temporum",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [
-        "PlayStation 4",
-        "Linux",
-        "Android",
-        "PC (Microsoft Windows)",
-        "iOS",
-        "Mac",
-        "Xbox One",
-        "Nintendo Switch"
-      ],
-      "season": null,
-      "popularity": 6,
-      "url": "https://www.igdb.com/games/football-story",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7c51.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Petit Planet",
-      "creator": "miHoYo",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [
-        "Nintendo Switch 2",
-        "Android",
-        "PC (Microsoft Windows)",
-        "iOS"
-      ],
-      "season": null,
-      "popularity": 26,
-      "url": "https://www.igdb.com/games/petit-planet",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codulh.jpg"
-    },
-    {
-      "type": "game",
-      "title": "The Regreening",
-      "creator": "Positive Impact Games",
-      "date": "2026-12-05",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 6,
-      "url": "https://www.igdb.com/games/the-regreening",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod730.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Fart Together",
-      "creator": "GamesMrkt",
-      "date": "2026-12-07",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Mac"
-      ],
-      "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/fart-together",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1nc.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Mik",
-      "creator": "Stefaaan06",
-      "date": "2026-12-07",
-      "month": "2026-12",
-      "platforms": [
-        "Linux",
-        "PC (Microsoft Windows)",
-        "Mac"
-      ],
-      "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/mik",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coao9n.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Muri: Wildwoods",
-      "creator": "Speldosa Interactive",
-      "date": "2026-12-07",
-      "month": "2026-12",
-      "platforms": [
-        "Linux",
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 7,
-      "url": "https://www.igdb.com/games/muri-wildwoods",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codx5g.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Don't Fret",
-      "creator": "Scary Kid Studios",
-      "date": "2026-12-08",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 9,
-      "url": "https://www.igdb.com/games/dont-fret",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6xj.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Drunken Goddess Reflux",
-      "creator": "Alliance Arts, WHO YOU",
-      "date": "2026-12-08",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/drunken-goddess-reflux",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobz6d.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Guns of Eschaton",
-      "creator": "Eschatology Entertainment",
-      "date": "2026-12-08",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 23,
-      "url": "https://www.igdb.com/games/guns-of-eschaton",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrqy.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Attack on Titan 3",
-      "creator": "Omega Force",
-      "date": "2026-12-10",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "Nintendo Switch 2",
-        "PC (Microsoft Windows)",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 17,
-      "url": "https://www.igdb.com/games/attack-on-titan-3",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocn7y.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Citystate Metropolis",
-      "creator": "Andy Sztark",
-      "date": "2026-12-10",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 6,
-      "url": "https://www.igdb.com/games/citystate-metropolis",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coalij.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Professor Layton and the New World of Steam",
-      "creator": "LEVEL-5",
-      "date": "2026-12-10",
-      "month": "2026-12",
-      "platforms": [
-        "Nintendo Switch 2",
-        "PC (Microsoft Windows)",
-        "PlayStation 5",
-        "Nintendo Switch"
-      ],
-      "season": null,
-      "popularity": 37,
-      "url": "https://www.igdb.com/games/professor-layton-and-the-new-world-of-steam",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgg1.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Stage Tour",
-      "creator": "RedOctane Games",
-      "date": "2026-12-10",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "Nintendo Switch 2",
-        "PC (Microsoft Windows)",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 15,
-      "url": "https://www.igdb.com/games/stage-tour",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocriy.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Path of Exile 2",
-      "creator": "Grinding Gear Games",
-      "date": "2026-12-11",
-      "month": "2026-12",
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "PlayStation 5",
-        "Mac"
-      ],
-      "season": null,
-      "popularity": 45,
-      "url": "https://www.igdb.com/games/path-of-exile-2",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxst.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Silver Palace",
-      "creator": "",
-      "date": "2026-12-14",
-      "month": "2026-12",
-      "platforms": [
-        "Android",
-        "PC (Microsoft Windows)",
-        "iOS",
-        "PlayStation 5"
-      ],
-      "season": null,
-      "popularity": 152,
-      "url": "https://www.igdb.com/games/silver-palace",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxey.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Defilade",
-      "creator": "RBGames",
-      "date": "2026-12-15",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Mac"
-      ],
-      "season": null,
-      "popularity": 6,
-      "url": "https://www.igdb.com/games/defilade",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1ap.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Sandcastle",
-      "creator": "Bubblebird Studio",
-      "date": "2026-12-15",
-      "month": "2026-12",
-      "platforms": [
-        "Linux",
-        "PC (Microsoft Windows)",
-        "Mac"
-      ],
-      "season": null,
-      "popularity": 8,
-      "url": "https://www.igdb.com/games/sandcastle--1",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobz9h.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Firestorm",
-      "creator": "Totem Arts",
-      "date": "2026-12-18",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 7,
-      "url": "https://www.igdb.com/games/firestorm--1",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co66on.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Gravebound",
-      "creator": "Crater Studios",
-      "date": "2026-12-27",
-      "month": "2026-12",
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/gravebound",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyh9.jpg"
-    },
     {
       "type": "game",
       "title": "Armatus",
@@ -474,7 +14,7 @@
         "PlayStation 5"
       ],
       "season": null,
-      "popularity": 35,
+      "popularity": 36,
       "url": "https://www.igdb.com/games/armatus",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave0.jpg"
     },
@@ -556,7 +96,7 @@
         "PlayStation 5"
       ],
       "season": null,
-      "popularity": 139,
+      "popularity": 141,
       "url": "https://www.igdb.com/games/stranger-than-heaven",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobu6l.jpg"
     },
@@ -862,7 +402,7 @@
         "Nintendo Switch 2"
       ],
       "season": null,
-      "popularity": 37,
+      "popularity": 36,
       "url": "https://www.igdb.com/games/metroid-ravenous",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvge.jpg"
     },
@@ -935,191 +475,61 @@
     },
     {
       "type": "game",
-      "title": "Breathedge 2",
-      "creator": "RedRuins Softworks",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "PlayStation 5",
-        "Xbox One"
-      ],
-      "season": null,
-      "popularity": 15,
-      "url": "https://www.igdb.com/games/breathedge-2",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coct26.jpg"
-    },
-    {
-      "type": "game",
-      "title": "CrisisX",
-      "creator": "HK HERO ENTERTAINMENT",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "Android",
-        "PC (Microsoft Windows)",
-        "iOS"
-      ],
-      "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/crisisx",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9ik.jpg"
-    },
-    {
-      "type": "game",
-      "title": "DDoD",
-      "creator": "The Future Entertainment Company",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/ddod",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coalyn.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Hollywood Animal",
-      "creator": "Weappy Studio",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "Linux",
-        "PC (Microsoft Windows)",
-        "Mac"
-      ],
-      "season": null,
-      "popularity": 9,
-      "url": "https://www.igdb.com/games/hollywood-animal",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7cdj.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Into the Fire",
-      "creator": "Starward Industries",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 20,
-      "url": "https://www.igdb.com/games/into-the-fire--1",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtdw.jpg"
-    },
-    {
-      "type": "game",
-      "title": "My Femboy Roommate: Special Weekend",
-      "creator": "Softboi Games",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 9,
-      "url": "https://www.igdb.com/games/my-femboy-roommate-special-weekend",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeg1.jpg"
-    },
-    {
-      "type": "game",
-      "title": "PACS: Post Apocalypse Courier Service",
-      "creator": "Studio 316",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/pacs-post-apocalypse-courier-service",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocpjf.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Rob Run",
-      "creator": "Kefir",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "season": null,
-      "popularity": 8,
-      "url": "https://www.igdb.com/games/rob-run",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5g2.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Seed",
-      "creator": "Klang Games",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Mac"
-      ],
-      "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/seed--3",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjv0.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Spook-A-Boo",
-      "creator": "Wala Interactive",
-      "date": null,
-      "month": null,
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "PlayStation 5",
-        "Nintendo Switch"
-      ],
-      "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/spook-a-boo",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9cm5.jpg"
-    },
-    {
-      "type": "game",
-      "title": "Terminal War",
-      "creator": "Albatross Interactive",
-      "date": null,
-      "month": null,
+      "title": "Elta: Defy All Gods",
+      "creator": "Afterburner Studios",
+      "date": "2027-02-02",
+      "month": "2027-02",
       "platforms": [
         "Xbox Series X|S",
         "PC (Microsoft Windows)",
         "PlayStation 5"
       ],
       "season": null,
-      "popularity": 8,
-      "url": "https://www.igdb.com/games/terminal-war",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4pk.jpg"
+      "popularity": 14,
+      "url": "https://www.igdb.com/games/elta-defy-all-gods",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrge.jpg"
     },
     {
       "type": "game",
-      "title": "The Legend of California",
-      "creator": "Kintsugiyama",
-      "date": null,
-      "month": null,
+      "title": "He-Man and the Masters of the Universe: Dragon Pearl of Destruction",
+      "creator": "Bitmap Bureau",
+      "date": "2027-02-04",
+      "month": "2027-02",
       "platforms": [
-        "PC (Microsoft Windows)"
+        "Xbox Series X|S",
+        "PlayStation 4",
+        "PC (Microsoft Windows)",
+        "PlayStation 5",
+        "Xbox One",
+        "Nintendo Switch"
       ],
       "season": null,
-      "popularity": 5,
-      "url": "https://www.igdb.com/games/the-legend-of-california",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobr9r.jpg"
+      "popularity": 17,
+      "url": "https://www.igdb.com/games/he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaax5.jpg"
     },
     {
       "type": "game",
-      "title": "V.E.D.A: The Awakening of Souls",
-      "creator": "",
-      "date": null,
-      "month": null,
+      "title": "Metro 2039",
+      "creator": "4A Games",
+      "date": "2027-02-04",
+      "month": "2027-02",
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "PlayStation 5"
+      ],
+      "season": null,
+      "popularity": 138,
+      "url": "https://www.igdb.com/games/metro-2039",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxor.jpg"
+    },
+    {
+      "type": "game",
+      "title": "They Are Here: Alien Abduction Horror",
+      "creator": "DEKLAZON",
+      "date": "2027-02-04",
+      "month": "2027-02",
       "platforms": [
         "Xbox Series X|S",
         "PC (Microsoft Windows)",
@@ -1127,321 +537,212 @@
         "Nintendo Switch"
       ],
       "season": null,
+      "popularity": 9,
+      "url": "https://www.igdb.com/games/they-are-here-alien-abduction-horror",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co46de.jpg"
+    },
+    {
+      "type": "game",
+      "title": "Wild Life",
+      "creator": "Candy Valley Network",
+      "date": "2027-02-08",
+      "month": "2027-02",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "season": null,
+      "popularity": 6,
+      "url": "https://www.igdb.com/games/wild-life",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4w9.jpg"
+    },
+    {
+      "type": "game",
+      "title": "Wardens of Avalon",
+      "creator": "Runes Studio",
+      "date": "2027-02-09",
+      "month": "2027-02",
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "season": null,
+      "popularity": 15,
+      "url": "https://www.igdb.com/games/wardens-of-avalon",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77w.jpg"
+    },
+    {
+      "type": "game",
+      "title": "Demi and the Fractured Dream",
+      "creator": "Yarn Owl Studios",
+      "date": "2027-02-11",
+      "month": "2027-02",
+      "platforms": [
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "PC (Microsoft Windows)",
+        "PlayStation 5",
+        "Nintendo Switch"
+      ],
+      "season": null,
+      "popularity": 10,
+      "url": "https://www.igdb.com/games/demi-and-the-fractured-dream",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxk3.jpg"
+    },
+    {
+      "type": "game",
+      "title": "Tomb Raider: Legacy of Atlantis",
+      "creator": "Crystal Dynamics, Flying Wild Hog",
+      "date": "2027-02-12",
+      "month": "2027-02",
+      "platforms": [
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "PC (Microsoft Windows)",
+        "PlayStation 5"
+      ],
+      "season": null,
+      "popularity": 184,
+      "url": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1kg.jpg"
+    },
+    {
+      "type": "game",
+      "title": "Yu-Gi-Oh! Tag Force GX",
+      "creator": "",
+      "date": "2027-02-16",
+      "month": "2027-02",
+      "platforms": [
+        "Nintendo Switch 2",
+        "PC (Microsoft Windows)",
+        "Nintendo Switch"
+      ],
+      "season": null,
       "popularity": 5,
-      "url": "https://www.igdb.com/games/v-dot-e-d-dot-a-the-awakening-of-souls",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzvf.jpg"
+      "url": "https://www.igdb.com/games/yu-gi-oh-tag-force-gx",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvbp.jpg"
     },
     {
-      "type": "movie",
-      "title": "Asteriks i Obeliks: Królestwo Nubii",
-      "creator": "Alexandre Heboyan",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [],
+      "type": "game",
+      "title": "Among Us Story: On Guard",
+      "creator": "Innersloth",
+      "date": "2027-02-17",
+      "month": "2027-02",
+      "platforms": [
+        "Nintendo Switch 2",
+        "Android",
+        "PC (Microsoft Windows)",
+        "iOS",
+        "Mac",
+        "Nintendo Switch"
+      ],
       "season": null,
-      "popularity": 8.1659,
-      "url": "https://www.themoviedb.org/movie/1084728",
-      "cover": "https://image.tmdb.org/t/p/w342/7w1vmdo3ULnbVvmfLW32l6Pmaks.jpg"
+      "popularity": 8,
+      "url": "https://www.igdb.com/games/among-us-story-on-guard",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6ma.jpg"
     },
     {
-      "type": "movie",
-      "title": "Behemot!",
-      "creator": "Tony Gilroy",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [],
+      "type": "game",
+      "title": "Mr Magpie's Harmless Card Game",
+      "creator": "Giant Light Studios",
+      "date": "2027-02-18",
+      "month": "2027-02",
+      "platforms": [
+        "Xbox Series X|S",
+        "Web browser",
+        "Nintendo Switch 2",
+        "PC (Microsoft Windows)",
+        "PlayStation 5",
+        "Mac"
+      ],
       "season": null,
-      "popularity": 14.5427,
-      "url": "https://www.themoviedb.org/movie/1452168",
-      "cover": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg"
+      "popularity": 6,
+      "url": "https://www.igdb.com/games/mr-magpies-harmless-card-game",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg"
     },
     {
-      "type": "movie",
-      "title": "Buddy",
-      "creator": "Casper Kelly",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [],
+      "type": "game",
+      "title": "Persona 4 Revival",
+      "creator": "P Studio",
+      "date": "2027-02-18",
+      "month": "2027-02",
+      "platforms": [
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "PC (Microsoft Windows)",
+        "PlayStation 5"
+      ],
       "season": null,
-      "popularity": 18.8618,
-      "url": "https://www.themoviedb.org/movie/1514026",
-      "cover": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg"
+      "popularity": 77,
+      "url": "https://www.igdb.com/games/persona-4-revival",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7iu.jpg"
     },
     {
-      "type": "movie",
-      "title": "Chmurka i Burza i przyjaciele z Psopotu",
-      "creator": "Piotr Różycki, Alicja Gapińska",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [],
+      "type": "game",
+      "title": "The Road of Dust and Sorrow",
+      "creator": "Painted Black Games",
+      "date": "2027-02-19",
+      "month": "2027-02",
+      "platforms": [
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "PC (Microsoft Windows)",
+        "PlayStation 5",
+        "Nintendo Switch"
+      ],
       "season": null,
-      "popularity": 0.5238,
-      "url": "https://www.themoviedb.org/movie/1735307",
-      "cover": "https://image.tmdb.org/t/p/w342/lo0lsvJMOQiC9F15X887ADVVhXd.jpg"
+      "popularity": 13,
+      "url": "https://www.igdb.com/games/the-road-of-dust-and-sorrow",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob3pt.jpg"
     },
     {
-      "type": "movie",
-      "title": "Dzika noc 2",
-      "creator": "Tommy Wirkola",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [],
+      "type": "game",
+      "title": "Fable",
+      "creator": "Playground Games",
+      "date": "2027-02-23",
+      "month": "2027-02",
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "PlayStation 5"
+      ],
       "season": null,
-      "popularity": 22.4353,
-      "url": "https://www.themoviedb.org/movie/1078446",
-      "cover": "https://image.tmdb.org/t/p/w342/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
+      "popularity": 471,
+      "url": "https://www.igdb.com/games/fable--1",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg"
     },
     {
-      "type": "movie",
-      "title": "Mein Freund Barry",
-      "creator": "Markus Welter",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [],
+      "type": "game",
+      "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
+      "creator": "Gust",
+      "date": "2027-02-25",
+      "month": "2027-02",
+      "platforms": [
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "PC (Microsoft Windows)",
+        "PlayStation 5"
+      ],
       "season": null,
-      "popularity": 1.175,
-      "url": "https://www.themoviedb.org/movie/1494724",
-      "cover": "https://image.tmdb.org/t/p/w342/ivCeO145LeO3kzmUaJxq20EAOET.jpg"
+      "popularity": 7,
+      "url": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod1q5.jpg"
     },
     {
-      "type": "movie",
-      "title": "Odwilż",
-      "creator": "Manuela Martelli",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [],
+      "type": "game",
+      "title": "Warhammer 40,000: Dark Heresy",
+      "creator": "Owlcat Games",
+      "date": "2027-02-25",
+      "month": "2027-02",
+      "platforms": [
+        "Xbox Series X|S",
+        "Nintendo Switch 2",
+        "PC (Microsoft Windows)",
+        "PlayStation 5",
+        "Mac"
+      ],
       "season": null,
-      "popularity": 2.0314,
-      "url": "https://www.themoviedb.org/movie/1210268",
-      "cover": "https://image.tmdb.org/t/p/w342/sLP4vn5MHnumTozQ699X8vtCOgC.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Pociąg",
-      "creator": "Mysskin",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 5.7462,
-      "url": "https://www.themoviedb.org/movie/1213227",
-      "cover": "https://image.tmdb.org/t/p/w342/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Tierra Viva",
-      "creator": "Blaise Grisson",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0.3822,
-      "url": "https://www.themoviedb.org/movie/1781535",
-      "cover": "https://image.tmdb.org/t/p/w342/gojndEwebcjom6E68nYkjxEp8qm.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Krwawa Maczeta",
-      "creator": "Aleksander Ikaniewicz",
-      "date": "2026-12-06",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0.4065,
-      "url": "https://www.themoviedb.org/movie/1889221",
-      "cover": "https://image.tmdb.org/t/p/w342/s78FtZ5ITa21ol5MRBvmMa1iEhx.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Budapeszt 1957",
-      "creator": "László Nemes",
-      "date": "2026-12-11",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 2.8372,
-      "url": "https://www.themoviedb.org/movie/803208",
-      "cover": "https://image.tmdb.org/t/p/w342/cfDIfmcIwBJddo5p3l3Q2CA9o5w.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Debiut",
-      "creator": "Jesse Eisenberg",
-      "date": "2026-12-11",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 37.78,
-      "url": "https://www.themoviedb.org/movie/1391239",
-      "cover": "https://image.tmdb.org/t/p/w342/8zSfBLQlZAFGWqoQzpCk3pXixyX.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Widzę budynki upadające niczym błyskawice",
-      "creator": "Clio Barnard",
-      "date": "2026-12-11",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 2.5279,
-      "url": "https://www.themoviedb.org/movie/1455247",
-      "cover": "https://image.tmdb.org/t/p/w342/jBPmzJX3Q2KMpwD4wUdBij0dDow.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Wiklinowy mąż",
-      "creator": "Alex Huston Fischer, Eleanor Wilson",
-      "date": "2026-12-11",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 30.2335,
-      "url": "https://www.themoviedb.org/movie/1195803",
-      "cover": "https://image.tmdb.org/t/p/w342/l8gbeIft14iCQKLrVZNmCgNe3sA.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Diuna: Część trzecia",
-      "creator": "Denis Villeneuve",
-      "date": "2026-12-15",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 314.2879,
-      "url": "https://www.themoviedb.org/movie/1170608",
-      "cover": "https://image.tmdb.org/t/p/w342/nhfOh5lYsaBVx5RN8AqX1dsJmzC.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Avengers: Doomsday",
-      "creator": "Joe Russo, Anthony Russo",
-      "date": "2026-12-16",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 919.2383,
-      "url": "https://www.themoviedb.org/movie/1003596",
-      "cover": "https://image.tmdb.org/t/p/w342/hMotqODyfCeyKCgZSrjAskZ10zt.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Król",
-      "creator": "सिद्धार्थ आनंद",
-      "date": "2026-12-24",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 186.6933,
-      "url": "https://www.themoviedb.org/movie/1145110",
-      "cover": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Jumanji: Wielka ucieczka",
-      "creator": "Jake Kasdan",
-      "date": "2026-12-25",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 221.831,
-      "url": "https://www.themoviedb.org/movie/1260649",
-      "cover": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Ostatni Hamlet",
-      "creator": "Simon Stone",
-      "date": "2026-12-25",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 9.7227,
-      "url": "https://www.themoviedb.org/movie/1599230",
-      "cover": "https://image.tmdb.org/t/p/w342/kohUtEueIVyDXC30MaOdi36aAwn.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Wanda i jej banda",
-      "creator": "Marcin Kobylecki",
-      "date": "2026-12-25",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0.9925,
-      "url": "https://www.themoviedb.org/movie/1840304",
-      "cover": "https://image.tmdb.org/t/p/w342/wpwBiItQ5aCd6GzMetu8D2ZomHR.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Adam",
-      "creator": "Tomek Matuszczak",
-      "date": "2026-12-26",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 1.4365,
-      "url": "https://www.themoviedb.org/movie/1638257",
-      "cover": "https://image.tmdb.org/t/p/w342/kxeyznneEbg4HUlXQIidU3cna3o.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Natura miłości",
-      "creator": "Rodrigo Sorogoyen",
-      "date": "2026-12-28",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 7.4237,
-      "url": "https://www.themoviedb.org/movie/1074074",
-      "cover": "https://image.tmdb.org/t/p/w342/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Fjord",
-      "creator": "Cristian Mungiu",
-      "date": "2026-12-29",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 29.3215,
-      "url": "https://www.themoviedb.org/movie/1401459",
-      "cover": "https://image.tmdb.org/t/p/w342/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Czarna kula",
-      "creator": "Javier Ambrossi, Javier Calvo",
-      "date": "2026-12-30",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 54.6987,
-      "url": "https://www.themoviedb.org/movie/1422041",
-      "cover": "https://image.tmdb.org/t/p/w342/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "ONIRBAJA 9",
-      "creator": "Paweł Kwiatkowski",
-      "date": "2026-12-30",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0.9467,
-      "url": "https://www.themoviedb.org/movie/1889682",
-      "cover": "https://image.tmdb.org/t/p/w342/2GF6LNyxvNI4U1x5YqyywOPjQeE.jpg"
-    },
-    {
-      "type": "movie",
-      "title": "Untwist",
-      "creator": "Karolina Wilczyńska",
-      "date": "2026-12-30",
-      "month": "2026-12",
-      "platforms": [],
-      "season": null,
-      "popularity": 0.2329,
-      "url": "https://www.themoviedb.org/movie/1893425",
-      "cover": "https://image.tmdb.org/t/p/w342/pQedd1n6WeLahE7TDlWEkgHPY0u.jpg"
+      "popularity": 31,
+      "url": "https://www.igdb.com/games/warhammer-40000-dark-heresy",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa03o.jpg"
     },
     {
       "type": "movie",
@@ -1451,7 +752,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 54.7831,
+      "popularity": 53.3036,
       "url": "https://www.themoviedb.org/movie/1585239",
       "cover": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
     },
@@ -1463,7 +764,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 69.1455,
+      "popularity": 69.737,
       "url": "https://www.themoviedb.org/movie/791523",
       "cover": "https://image.tmdb.org/t/p/w342/gGNOZLrDE6EiOAqxbROS1K0FjQb.jpg"
     },
@@ -1475,7 +776,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 4.2164,
+      "popularity": 3.8397,
       "url": "https://www.themoviedb.org/movie/1181107",
       "cover": "https://image.tmdb.org/t/p/w342/26WCyFfgf2ZTU2J87ohdwIkNsYN.jpg"
     },
@@ -1487,7 +788,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 6.6495,
+      "popularity": 7.2206,
       "url": "https://www.themoviedb.org/movie/1380163",
       "cover": "https://image.tmdb.org/t/p/w342/6ZMFBYRI56hmvmEf3XRWUYWWwel.jpg"
     },
@@ -1499,7 +800,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 0.8005,
+      "popularity": 0.8476,
       "url": "https://www.themoviedb.org/movie/1325963",
       "cover": "https://image.tmdb.org/t/p/w342/A5oOUvnBSqoAyYgxglVUuYRoDZp.jpg"
     },
@@ -1511,7 +812,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 133.6299,
+      "popularity": 135.4325,
       "url": "https://www.themoviedb.org/movie/1421903",
       "cover": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg"
     },
@@ -1523,7 +824,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 1.0161,
+      "popularity": 0.986,
       "url": "https://www.themoviedb.org/movie/1563602",
       "cover": "https://image.tmdb.org/t/p/w342/r3stYH391FkgQeuBlu8YfuIzEwg.jpg"
     },
@@ -1535,7 +836,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 49.799,
+      "popularity": 52.2797,
       "url": "https://www.themoviedb.org/movie/1300926",
       "cover": "https://image.tmdb.org/t/p/w342/8r1qzhuuT314xpScSr1Npm9dV6w.jpg"
     },
@@ -1547,7 +848,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 1.0261,
+      "popularity": 1.2144,
       "url": "https://www.themoviedb.org/movie/1663788",
       "cover": ""
     },
@@ -1559,7 +860,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 0.9382,
+      "popularity": 0.9089,
       "url": "https://www.themoviedb.org/movie/1514333",
       "cover": "https://image.tmdb.org/t/p/w342/xaiJzTCdZpbFC4JB0sTNMFgAu1A.jpg"
     },
@@ -1571,7 +872,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 24.6174,
+      "popularity": 25.8109,
       "url": "https://www.themoviedb.org/movie/1532610",
       "cover": "https://image.tmdb.org/t/p/w342/vodEuyla7GQLZIKmQbvDSInNZlN.jpg"
     },
@@ -1583,7 +884,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 1.2656,
+      "popularity": 1.2705,
       "url": "https://www.themoviedb.org/movie/1615932",
       "cover": "https://image.tmdb.org/t/p/w342/ucj2N4gL2YqWXbCUCJqCogX8BGb.jpg"
     },
@@ -1595,7 +896,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 1.4631,
+      "popularity": 1.5574,
       "url": "https://www.themoviedb.org/movie/1516518",
       "cover": "https://image.tmdb.org/t/p/w342/uSeB4aMV7wRDSLWnnpAjj7Oq5AK.jpg"
     },
@@ -1607,7 +908,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 23.8026,
+      "popularity": 22.6594,
       "url": "https://www.themoviedb.org/movie/1440769",
       "cover": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg"
     },
@@ -1619,7 +920,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 0.4529,
+      "popularity": 0.5205,
       "url": "https://www.themoviedb.org/movie/1744707",
       "cover": ""
     },
@@ -1631,7 +932,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 0.7945,
+      "popularity": 0.8107,
       "url": "https://www.themoviedb.org/movie/1720808",
       "cover": "https://image.tmdb.org/t/p/w342/i0aVYhcpGYAUGByinBurUaMwmGV.jpg"
     },
@@ -1643,7 +944,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 1.1023,
+      "popularity": 0.8191,
       "url": "https://www.themoviedb.org/movie/1430655",
       "cover": "https://image.tmdb.org/t/p/w342/jqd2cLtyZ9RlVTZd9fe2lWZF0BV.jpg"
     },
@@ -1655,7 +956,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 4.1928,
+      "popularity": 3.7889,
       "url": "https://www.themoviedb.org/movie/1425472",
       "cover": "https://image.tmdb.org/t/p/w342/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg"
     },
@@ -1667,433 +968,165 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 4.9231,
+      "popularity": 5.875,
       "url": "https://www.themoviedb.org/movie/920167",
       "cover": "https://image.tmdb.org/t/p/w342/uvXOpE3okoQREnJP8utLJBwXmmx.jpg"
     },
     {
-      "type": "series",
-      "title": "Małpi biznes",
-      "creator": "Bill Lawrence",
-      "date": "2026-12-01",
-      "month": "2026-12",
-      "platforms": [
-        "Apple TV",
-        "Apple TV Amazon Channel"
-      ],
-      "season": 2,
-      "popularity": 142.9497,
-      "url": "https://www.themoviedb.org/tv/130853/season/2",
-      "cover": "https://image.tmdb.org/t/p/w342/9INckSNMSMoCPI4pBRZm5OdYBcz.jpg"
+      "type": "movie",
+      "title": "Algorytm władzy",
+      "creator": "Luca Guadagnino",
+      "date": "2027-02-05",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 22.8368,
+      "url": "https://www.themoviedb.org/movie/1492198",
+      "cover": "https://image.tmdb.org/t/p/w342/a6hfmR3sUKCRXMdTOTUPvtqQ2QN.jpg"
     },
     {
-      "type": "series",
-      "title": "Trinity",
-      "creator": "Jed Mercurio",
-      "date": "2026-12-01",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 1,
-      "popularity": 27.3852,
-      "url": "https://www.themoviedb.org/tv/294607/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg"
+      "type": "movie",
+      "title": "Co wyszeptał nam deszcz",
+      "creator": "Tymoteusz Kutz",
+      "date": "2027-02-05",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 0.7654,
+      "url": "https://www.themoviedb.org/movie/1797764",
+      "cover": "https://image.tmdb.org/t/p/w342/rJRYcNKVymBP9iyWrJBVEXDYkCi.jpg"
     },
     {
-      "type": "series",
-      "title": "Duma i uprzedzenie",
+      "type": "movie",
+      "title": "Egzamin '84",
+      "creator": "Mateusz Olszewski",
+      "date": "2027-02-05",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 2.0075,
+      "url": "https://www.themoviedb.org/movie/1720365",
+      "cover": "https://image.tmdb.org/t/p/w342/4Rmnu0GRXz63vD2YmSyGyZLtbi9.jpg"
+    },
+    {
+      "type": "movie",
+      "title": "Magic Hour",
+      "creator": "Marcin Borchardt",
+      "date": "2027-02-05",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 0.9949,
+      "url": "https://www.themoviedb.org/movie/1658452",
+      "cover": "https://image.tmdb.org/t/p/w342/n3KvnoIh0sseLjipqTjXzXmf7P5.jpg"
+    },
+    {
+      "type": "movie",
+      "title": "Minotaur",
+      "creator": "Andriej Zwiagincew",
+      "date": "2027-02-05",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 18.8006,
+      "url": "https://www.themoviedb.org/movie/848700",
+      "cover": "https://image.tmdb.org/t/p/w342/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg"
+    },
+    {
+      "type": "movie",
+      "title": "Wszyscy jesteśmy sobie obcy",
+      "creator": "陳哲藝",
+      "date": "2027-02-05",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 2.6273,
+      "url": "https://www.themoviedb.org/movie/884692",
+      "cover": "https://image.tmdb.org/t/p/w342/9G0s6EQFttppyiWJG9bYCy8I8u.jpg"
+    },
+    {
+      "type": "movie",
+      "title": "Zaginione",
+      "creator": "Antonio Galdames",
+      "date": "2027-02-05",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 1.2582,
+      "url": "https://www.themoviedb.org/movie/1807280",
+      "cover": "https://image.tmdb.org/t/p/w342/16oDl3J3KnscCcnSt9JaiKMVwMQ.jpg"
+    },
+    {
+      "type": "movie",
+      "title": "Wanda",
+      "creator": "Adrian Panek",
+      "date": "2027-02-12",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 1.7964,
+      "url": "https://www.themoviedb.org/movie/1643451",
+      "cover": "https://image.tmdb.org/t/p/w342/AhxCzdNyQNMlpQzk41xLNtmeeMA.jpg"
+    },
+    {
+      "type": "movie",
+      "title": "Genzie. Dzięki!",
       "creator": "",
-      "date": "2026-12-03",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 1,
-      "popularity": 20.5924,
-      "url": "https://www.themoviedb.org/tv/288672/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg"
+      "date": "2027-02-19",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 0.6484,
+      "url": "https://www.themoviedb.org/movie/1803109",
+      "cover": ""
     },
     {
-      "type": "series",
-      "title": "पंचायत",
-      "creator": "Chandan Kumar, Deepak Kumar Mishra, Arunabh Kumar, Akshat Vijaywargiya, Adarsh Kushwah",
-      "date": "2026-12-03",
-      "month": "2026-12",
-      "platforms": [
-        "Amazon Prime Video"
-      ],
-      "season": 5,
-      "popularity": 22.9435,
-      "url": "https://www.themoviedb.org/tv/101352/season/5",
-      "cover": "https://image.tmdb.org/t/p/w342/r1lG5QZp3eSXCI0OzQHzR3ukI4E.jpg"
+      "type": "movie",
+      "title": "Flesh and Fuel",
+      "creator": "Pierre le Gall",
+      "date": "2027-02-26",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 1.5959,
+      "url": "https://www.themoviedb.org/movie/1084814",
+      "cover": "https://image.tmdb.org/t/p/w342/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg"
     },
     {
-      "type": "series",
-      "title": "Człowieku, to jest Floryda",
-      "creator": "Mark Herwick, Jeff Tomsic",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [
-        "HBO Max"
-      ],
-      "season": 3,
-      "popularity": 22.3067,
-      "url": "https://www.themoviedb.org/tv/273801/season/3",
-      "cover": "https://image.tmdb.org/t/p/w342/fRXiqcvb06Am1W3ogEeCYOJgK2R.jpg"
+      "type": "movie",
+      "title": "Klarnet",
+      "creator": "Tola Jasionowska",
+      "date": "2027-02-26",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 1.607,
+      "url": "https://www.themoviedb.org/movie/1513079",
+      "cover": "https://image.tmdb.org/t/p/w342/eTWg8dw4KhiLOOID0X74fFVm4tU.jpg"
     },
     {
-      "type": "series",
-      "title": "Diabelska godzina",
-      "creator": "Tom Moran",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [
-        "Amazon Prime Video"
-      ],
-      "season": 3,
-      "popularity": 17.9862,
-      "url": "https://www.themoviedb.org/tv/157061/season/3",
-      "cover": "https://image.tmdb.org/t/p/w342/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg"
+      "type": "movie",
+      "title": "Kvinde Ukendt",
+      "creator": "May el-Toukhy",
+      "date": "2027-02-26",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 3.3148,
+      "url": "https://www.themoviedb.org/movie/1511780",
+      "cover": "https://image.tmdb.org/t/p/w342/moWsebxgJjFB19CcZMvDjHEEbGp.jpg"
     },
     {
-      "type": "series",
-      "title": "P-Valley",
-      "creator": "Katori Hall",
-      "date": "2026-12-04",
-      "month": "2026-12",
-      "platforms": [
-        "Lionsgate+ Amazon Channel"
-      ],
-      "season": 3,
-      "popularity": 30.5831,
-      "url": "https://www.themoviedb.org/tv/87017/season/3",
-      "cover": "https://image.tmdb.org/t/p/w342/hzPPQDIQ0enPkJj9ufCGJtgi570.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Dar",
-      "creator": "Kim Tae-gyu, 함승훈",
-      "date": "2026-12-05",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 1,
-      "popularity": 50.4936,
-      "url": "https://www.themoviedb.org/tv/302987/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/yOybfkrgvX9dKjo7XXf6TKHSNnt.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Święty klejnot",
-      "creator": "정대윤, 정현민",
-      "date": "2026-12-05",
-      "month": "2026-12",
-      "platforms": [
-        "Amazon Prime Video"
-      ],
-      "season": 1,
-      "popularity": 38.226,
-      "url": "https://www.themoviedb.org/tv/258862/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/tBuaSpNvlRcHXbL5GonERovEFxR.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Cormoran Strike",
-      "creator": "J.K. Rowling, Ben Richards, Tom Edge",
-      "date": "2026-12-06",
-      "month": "2026-12",
-      "platforms": [
-        "Shahid VIP",
-        "HBO Max"
-      ],
-      "season": 7,
-      "popularity": 39.9773,
-      "url": "https://www.themoviedb.org/tv/72748/season/7",
-      "cover": "https://image.tmdb.org/t/p/w342/h62URHirwi4okTEIdcPuRxCFcDX.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Sygnał",
-      "creator": "김은희, 김원석",
-      "date": "2026-12-07",
-      "month": "2026-12",
-      "platforms": [
-        "Amazon Prime Video"
-      ],
-      "season": 2,
-      "popularity": 55.396,
-      "url": "https://www.themoviedb.org/tv/64840/season/2",
-      "cover": "https://image.tmdb.org/t/p/w342/6iYC3LBusLlxnr44pfnxu2beYQh.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Zbrodnie po sąsiedzku",
-      "creator": "Steve Martin, John Hoffman",
-      "date": "2026-12-08",
-      "month": "2026-12",
-      "platforms": [
-        "Disney Plus"
-      ],
-      "season": 6,
-      "popularity": 264.2664,
-      "url": "https://www.themoviedb.org/tv/107113/season/6",
-      "cover": "https://image.tmdb.org/t/p/w342/tj1LzMsxWFWlbasq7XLF3z7jy4N.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Maxton Hall - Dwa światy",
-      "creator": "",
-      "date": "2026-12-09",
-      "month": "2026-12",
-      "platforms": [
-        "Amazon Prime Video"
-      ],
-      "season": 3,
-      "popularity": 28.0269,
-      "url": "https://www.themoviedb.org/tv/250670/season/3",
-      "cover": "https://image.tmdb.org/t/p/w342/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Oszuści",
-      "creator": "Kaique Alves, KondZilla",
-      "date": "2026-12-09",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 1,
-      "popularity": 32.785,
-      "url": "https://www.themoviedb.org/tv/336108/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Morderstwo JonBenét Ramsey",
-      "creator": "Harrison Query, Tommy Wallach",
-      "date": "2026-12-10",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 1,
-      "popularity": 14.9481,
-      "url": "https://www.themoviedb.org/tv/270596/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Czas splendoru",
-      "creator": "노희경, 이윤정",
-      "date": "2026-12-11",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 1,
-      "popularity": 164.4546,
-      "url": "https://www.themoviedb.org/tv/256726/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/5SzLNVXBqpukDEwYkkocXZy8dd.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Esref Tek",
-      "creator": "Ethem Özışık",
-      "date": "2026-12-15",
-      "month": "2026-12",
-      "platforms": [
-        "Prime Video"
-      ],
-      "season": 1,
-      "popularity": 1135.3036,
-      "url": "https://www.themoviedb.org/tv/337372/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/n9WeNMhAhdkg30vL4VXMSnBBT3J.jpg"
-    },
-    {
-      "type": "series",
-      "title": "W klatce",
-      "creator": "Franck Gastambide, Sylvain Caron",
-      "date": "2026-12-16",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 2,
-      "popularity": 27.8566,
-      "url": "https://www.themoviedb.org/tv/230003/season/2",
-      "cover": "https://image.tmdb.org/t/p/w342/wrtwLQVILcajwL2ERdK49tWPPrv.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Nieoswojona ziemia",
-      "creator": "Nisha Ganatra",
-      "date": "2026-12-17",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 1,
-      "popularity": 20.4199,
-      "url": "https://www.themoviedb.org/tv/289729/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/6MdU6VD1qunaibS910v4qraLJJH.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Quiztopia",
-      "creator": "",
-      "date": "2026-12-17",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 1,
-      "popularity": 18.326,
-      "url": "https://www.themoviedb.org/tv/283220/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Wszystko wyjdzie na jaw",
-      "creator": "Ece Yörenç",
-      "date": "2026-12-17",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 1,
-      "popularity": 17.6978,
-      "url": "https://www.themoviedb.org/tv/320759/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/7P0ZNgjsEwoMVzeif75VMZ0OBCC.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Frisco King",
-      "creator": "Taylor Sheridan",
-      "date": "2026-12-18",
-      "month": "2026-12",
-      "platforms": [
-        "SkyShowtime",
-        "Sky Showtime Amazon Channel"
-      ],
-      "season": 1,
-      "popularity": 63.8034,
-      "url": "https://www.themoviedb.org/tv/296244/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Maestro na wyspie",
-      "creator": "Χριστόφορος Παπακαλιάτης",
-      "date": "2026-12-18",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 4,
-      "popularity": 22.5283,
-      "url": "https://www.themoviedb.org/tv/209504/season/4",
-      "cover": "https://image.tmdb.org/t/p/w342/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Emily w Paryżu",
-      "creator": "Darren Star",
-      "date": "2026-12-24",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 6,
-      "popularity": 196.6132,
-      "url": "https://www.themoviedb.org/tv/82596/season/6",
-      "cover": "https://image.tmdb.org/t/p/w342/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Harry Potter",
-      "creator": "Francesca Gardiner",
-      "date": "2026-12-25",
-      "month": "2026-12",
-      "platforms": [
-        "HBO Max"
-      ],
-      "season": 1,
-      "popularity": 638.7069,
-      "url": "https://www.themoviedb.org/tv/224377/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/r4Ilj6TENsp4ujbUYqA1z3mqjAr.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Morden i Sandhamn",
-      "creator": "Viveca Sten",
-      "date": "2026-12-25",
-      "month": "2026-12",
-      "platforms": [
-        "CDA Premium"
-      ],
-      "season": 12,
-      "popularity": 17.7924,
-      "url": "https://www.themoviedb.org/tv/55270/season/12",
-      "cover": "https://image.tmdb.org/t/p/w342/dZjcabuzr6SQ8TJNF4yzyisZz4R.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Morderstwa w Åre",
-      "creator": "Viveca Sten",
-      "date": "2026-12-27",
-      "month": "2026-12",
-      "platforms": [
-        "Netflix"
-      ],
-      "season": 2,
-      "popularity": 34.7306,
-      "url": "https://www.themoviedb.org/tv/224021/season/2",
-      "cover": "https://image.tmdb.org/t/p/w342/pOO1xohguU12WZqHUxllVwnpF1q.jpg"
-    },
-    {
-      "type": "series",
-      "title": "スピリットサークル",
-      "creator": "",
-      "date": "2026-12-27",
-      "month": "2026-12",
-      "platforms": [
-        "Crunchyroll Amazon Channel"
-      ],
-      "season": 1,
-      "popularity": 18.3653,
-      "url": "https://www.themoviedb.org/tv/341099/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/eJdBP4SpVX96nliyJgEjS4Ams9n.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Czarowanie na ekranie",
-      "creator": "",
-      "date": "2026-12-28",
-      "month": "2026-12",
-      "platforms": [
-        "HBO"
-      ],
-      "season": 1,
-      "popularity": 15.6099,
-      "url": "https://www.themoviedb.org/tv/346891/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/ywOS7eWvgH2q595pb0F9xN6pw9T.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Czarownice Mayfair",
-      "creator": "Esta Spalding, Michelle Ashford",
-      "date": "2026-12-30",
-      "month": "2026-12",
-      "platforms": [
-        "Player",
-        "CANAL+"
-      ],
-      "season": 3,
-      "popularity": 24.9069,
-      "url": "https://www.themoviedb.org/tv/207863/season/3",
-      "cover": "https://image.tmdb.org/t/p/w342/mDE33JDug9MgZemyWIhP2faJeKF.jpg"
+      "type": "movie",
+      "title": "Żółte listy",
+      "creator": "İlker Çatak",
+      "date": "2027-02-26",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 5.5675,
+      "url": "https://www.themoviedb.org/movie/1315657",
+      "cover": "https://image.tmdb.org/t/p/w342/gNrb0GhhSBDIcWgVsmngO4GlGPM.jpg"
     },
     {
       "type": "series",
@@ -2105,9 +1138,9 @@
         "CDA Premium"
       ],
       "season": 3,
-      "popularity": 13.6803,
+      "popularity": 13.2553,
       "url": "https://www.themoviedb.org/tv/210178/season/3",
-      "cover": "https://image.tmdb.org/t/p/w342/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg"
+      "cover": "https://image.tmdb.org/t/p/w342/wALfPbvCRa0vYXeesrVCc07772K.jpg"
     },
     {
       "type": "series",
@@ -2121,7 +1154,7 @@
         "BBC Player Amazon Channel"
       ],
       "season": 7,
-      "popularity": 30.8769,
+      "popularity": 29.5488,
       "url": "https://www.themoviedb.org/tv/62505/season/7",
       "cover": "https://image.tmdb.org/t/p/w342/5IZbTiPdWpfNSwaLS8zY4h15izT.jpg"
     },
@@ -2136,7 +1169,7 @@
         "BBC Player Amazon Channel"
       ],
       "season": 30,
-      "popularity": 49.949,
+      "popularity": 47.466,
       "url": "https://www.themoviedb.org/tv/2750/season/30",
       "cover": "https://image.tmdb.org/t/p/w342/yRwf0yAZvYMfFLMonPusv6F256s.jpg"
     },
@@ -2150,24 +1183,9 @@
         "Disney Plus"
       ],
       "season": 3,
-      "popularity": 58.4809,
+      "popularity": 57.6677,
       "url": "https://www.themoviedb.org/tv/226637/season/3",
       "cover": "https://image.tmdb.org/t/p/w342/syaFyE5VeDYqCrdVuRk5u60cRTg.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Marriage Toxin",
-      "creator": "",
-      "date": "2027-01-05",
-      "month": "2027-01",
-      "platforms": [
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel"
-      ],
-      "season": 2,
-      "popularity": 15.9458,
-      "url": "https://www.themoviedb.org/tv/301944/season/2",
-      "cover": "https://image.tmdb.org/t/p/w342/zu4CjL5zPjv9L0Smyk4bkgu4eEP.jpg"
     },
     {
       "type": "series",
@@ -2180,23 +1198,9 @@
         "Disney Plus"
       ],
       "season": 5,
-      "popularity": 72.3166,
+      "popularity": 71.2571,
       "url": "https://www.themoviedb.org/tv/208569/season/5",
       "cover": "https://image.tmdb.org/t/p/w342/96lf34n4lzeRwaWNvoXfQWjOs80.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Na wysokich obrotach",
-      "creator": "Julie Thacker, Mike Scully",
-      "date": "2027-01-06",
-      "month": "2027-01",
-      "platforms": [
-        "Disney Plus"
-      ],
-      "season": 3,
-      "popularity": 12.7691,
-      "url": "https://www.themoviedb.org/tv/260471/season/3",
-      "cover": "https://image.tmdb.org/t/p/w342/vEZgCD8UhAF1JJ484zfxoEePz8f.jpg"
     },
     {
       "type": "series",
@@ -2209,23 +1213,9 @@
         "CDA Premium"
       ],
       "season": 3,
-      "popularity": 14.9419,
+      "popularity": 14.305,
       "url": "https://www.themoviedb.org/tv/279603/season/3",
       "cover": "https://image.tmdb.org/t/p/w342/kJAKX5QVCbQYxrdlq0jFUA45zuj.jpg"
-    },
-    {
-      "type": "series",
-      "title": "Poszukiwany",
-      "creator": "George Kay",
-      "date": "2027-01-06",
-      "month": "2027-01",
-      "platforms": [
-        "Apple TV"
-      ],
-      "season": 1,
-      "popularity": 12.9384,
-      "url": "https://www.themoviedb.org/tv/290825/season/1",
-      "cover": "https://image.tmdb.org/t/p/w342/6WBpSzmWVVWqtK5BaywtNhBjTVq.jpg"
     },
     {
       "type": "series",
@@ -2239,9 +1229,23 @@
         "Lionsgate+ Amazon Channel"
       ],
       "season": 9,
-      "popularity": 259.7106,
+      "popularity": 262.4951,
       "url": "https://www.themoviedb.org/tv/79744/season/9",
       "cover": "https://image.tmdb.org/t/p/w342/kspM2yJGpGDGmz3K4WdYtPl2G9d.jpg"
+    },
+    {
+      "type": "series",
+      "title": "현혹",
+      "creator": "한재림",
+      "date": "2027-01-06",
+      "month": "2027-01",
+      "platforms": [
+        "Disney+"
+      ],
+      "season": 1,
+      "popularity": 12.6873,
+      "url": "https://www.themoviedb.org/tv/248334/season/1",
+      "cover": "https://image.tmdb.org/t/p/w342/kuiyV1IKosXzkKUnvKDKQApoZ1Z.jpg"
     },
     {
       "type": "series",
@@ -2254,7 +1258,7 @@
         "CDA Premium"
       ],
       "season": 20,
-      "popularity": 19.3598,
+      "popularity": 17.8876,
       "url": "https://www.themoviedb.org/tv/62957/season/20",
       "cover": "https://image.tmdb.org/t/p/w342/mPJRIlIBxpX02c9xaVYI4GCPdbP.jpg"
     },
@@ -2268,9 +1272,23 @@
         "HBO Max"
       ],
       "season": 3,
-      "popularity": 94.2117,
+      "popularity": 98.056,
       "url": "https://www.themoviedb.org/tv/250307/season/3",
       "cover": "https://image.tmdb.org/t/p/w342/sOVE4s9JSnBKZjhXOqMPEWd1Kbb.jpg"
+    },
+    {
+      "type": "series",
+      "title": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+      "creator": "",
+      "date": "2027-01-07",
+      "month": "2027-01",
+      "platforms": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "season": 1,
+      "popularity": 13.998,
+      "url": "https://www.themoviedb.org/tv/306120/season/1",
+      "cover": "https://image.tmdb.org/t/p/w342/jUBZ1q8ozhqc9YMP88nlvHLRMvh.jpg"
     },
     {
       "type": "series",
@@ -2282,7 +1300,7 @@
         "Netflix"
       ],
       "season": 2,
-      "popularity": 16.3232,
+      "popularity": 15.1142,
       "url": "https://www.themoviedb.org/tv/297438/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/znIUE0pL8RdkRXW7EE9mzvda6Vv.jpg"
     },
@@ -2296,9 +1314,23 @@
         "Disney Plus"
       ],
       "season": 2,
-      "popularity": 25.7859,
+      "popularity": 24.6206,
       "url": "https://www.themoviedb.org/tv/238843/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/d0ezMaPj86ZQIJnYIZdbZqUeaHu.jpg"
+    },
+    {
+      "type": "series",
+      "title": "猫と竜",
+      "creator": "",
+      "date": "2027-01-09",
+      "month": "2027-01",
+      "platforms": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "season": 2,
+      "popularity": 13.8639,
+      "url": "https://www.themoviedb.org/tv/284029/season/2",
+      "cover": "https://image.tmdb.org/t/p/w342/rttLYzY495WbXwjBvRCZbrvg68N.jpg"
     },
     {
       "type": "series",
@@ -2310,7 +1342,7 @@
         "Crunchyroll Amazon Channel"
       ],
       "season": 2,
-      "popularity": 20.1361,
+      "popularity": 18.639,
       "url": "https://www.themoviedb.org/tv/241628/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/xoEEBUILKgdXS5sGhJdZSuuDOCK.jpg"
     },
@@ -2324,7 +1356,7 @@
         "Disney+"
       ],
       "season": 2,
-      "popularity": 17.3135,
+      "popularity": 16.7698,
       "url": "https://www.themoviedb.org/tv/138503/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/rAgl03cfcLgPSzeozownXAdhDkw.jpg"
     },
@@ -2339,7 +1371,7 @@
         "Crunchyroll Amazon Channel"
       ],
       "season": 18,
-      "popularity": 48.3634,
+      "popularity": 40.6325,
       "url": "https://www.themoviedb.org/tv/56559/season/18",
       "cover": "https://image.tmdb.org/t/p/w342/4VIJlOaMSw8mxXqgoUnm8XcvTPx.jpg"
     },
@@ -2354,7 +1386,7 @@
         "Crunchyroll Amazon Channel"
       ],
       "season": 2,
-      "popularity": 23.8262,
+      "popularity": 21.4743,
       "url": "https://www.themoviedb.org/tv/208493/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/rYcEbaWrY2mbp7aqs0jnyCRBGcb.jpg"
     },
@@ -2368,7 +1400,7 @@
         "Netflix"
       ],
       "season": 2,
-      "popularity": 32.5376,
+      "popularity": 31.3388,
       "url": "https://www.themoviedb.org/tv/108545/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/xYFc6zmC9Z6WQ7PNZi9v8gq0FMs.jpg"
     },
@@ -2383,7 +1415,7 @@
         "Crunchyroll Amazon Channel"
       ],
       "season": 2,
-      "popularity": 22.4072,
+      "popularity": 21.0591,
       "url": "https://www.themoviedb.org/tv/118821/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/89svvkf0J3eHzNtn5IIneQncocO.jpg"
     },
@@ -2398,7 +1430,7 @@
         "Crunchyroll Amazon Channel"
       ],
       "season": 2,
-      "popularity": 15.4082,
+      "popularity": 14.9491,
       "url": "https://www.themoviedb.org/tv/229676/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/8bchsq7iJFk4JBLrez2l4RLk23E.jpg"
     },
@@ -2413,7 +1445,7 @@
         "Sky Showtime Amazon Channel"
       ],
       "season": 5,
-      "popularity": 46.8548,
+      "popularity": 45.3932,
       "url": "https://www.themoviedb.org/tv/97951/season/5",
       "cover": "https://image.tmdb.org/t/p/w342/6rWIip9MZELAA0SKii5WqsBDCYW.jpg"
     },
@@ -2427,7 +1459,7 @@
         "Netflix"
       ],
       "season": 2,
-      "popularity": 30.442,
+      "popularity": 32.7828,
       "url": "https://www.themoviedb.org/tv/207332/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/emDx3QCa6u7su9pX3sfMzeO5GL9.jpg"
     },
@@ -2441,7 +1473,7 @@
         "Disney+"
       ],
       "season": 2,
-      "popularity": 23.981,
+      "popularity": 23.78,
       "url": "https://www.themoviedb.org/tv/114461/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/rp9G4ohVVZVCACj6bgrU0XktfvX.jpg"
     },
@@ -2455,7 +1487,7 @@
         "Netflix"
       ],
       "season": 2,
-      "popularity": 18.1495,
+      "popularity": 17.2295,
       "url": "https://www.themoviedb.org/tv/225180/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/yIicgZGMTQxGCF0SbgCeGdXTyjz.jpg"
     },
@@ -2469,7 +1501,7 @@
         "Disney Plus"
       ],
       "season": 3,
-      "popularity": 24.4697,
+      "popularity": 21.446,
       "url": "https://www.themoviedb.org/tv/127706/season/3",
       "cover": "https://image.tmdb.org/t/p/w342/h7xhJ1uWu7FurJ3W5iKzrfiPF3K.jpg"
     },
@@ -2483,7 +1515,7 @@
         "Netflix"
       ],
       "season": 4,
-      "popularity": 27.5146,
+      "popularity": 25.0676,
       "url": "https://www.themoviedb.org/tv/117581/season/4",
       "cover": "https://image.tmdb.org/t/p/w342/2pYkmH4XO8NTgzh0lSZlRBPc40C.jpg"
     },
@@ -2498,7 +1530,7 @@
         "Polsat Box Go"
       ],
       "season": 3,
-      "popularity": 34.2053,
+      "popularity": 32.6654,
       "url": "https://www.themoviedb.org/tv/226174/season/3",
       "cover": "https://image.tmdb.org/t/p/w342/9ehrpt60SpGtyGiAOMJGWWelpIm.jpg"
     },
@@ -2512,7 +1544,7 @@
         "HBO Max"
       ],
       "season": 2,
-      "popularity": 18.0305,
+      "popularity": 17.344,
       "url": "https://www.themoviedb.org/tv/228878/season/2",
       "cover": "https://image.tmdb.org/t/p/w342/v3oZoQeDlNStyTTkvV2tZlvzlEE.jpg"
     },
@@ -2528,9 +1560,363 @@
         "Pilot WP"
       ],
       "season": 27,
-      "popularity": 87.9155,
+      "popularity": 84.7041,
       "url": "https://www.themoviedb.org/tv/90/season/27",
       "cover": "https://image.tmdb.org/t/p/w342/lNj4V1wJ4zi2ebhj438jpvbEA2u.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Koci domek Gabi",
+      "creator": "Traci Paige Johnson, Jennifer Twomey",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [
+        "Netflix"
+      ],
+      "season": 15,
+      "popularity": 27.1517,
+      "url": "https://www.themoviedb.org/tv/111474/season/15",
+      "cover": "https://image.tmdb.org/t/p/w342/sAxyklQ08fHwHUb6a2utSi8s5l2.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Morderstwo w małym mieście",
+      "creator": "Ian Weir",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [
+        "Polsat Box Go",
+        "Pilot WP"
+      ],
+      "season": 3,
+      "popularity": 20.8789,
+      "url": "https://www.themoviedb.org/tv/241549/season/3",
+      "cover": "https://image.tmdb.org/t/p/w342/x0vpT8onFB9nrlSYZ4pBJCvfu3u.jpg"
+    },
+    {
+      "type": "series",
+      "title": "THE ONE PIECE",
+      "creator": "",
+      "date": "2027-02-04",
+      "month": "2027-02",
+      "platforms": [
+        "Netflix"
+      ],
+      "season": 1,
+      "popularity": 4.5824,
+      "url": "https://www.themoviedb.org/tv/241709/season/1",
+      "cover": "https://image.tmdb.org/t/p/w342/6xP18XnYymHoAeYZxIhL0WETyvO.jpg"
+    },
+    {
+      "type": "series",
+      "title": "The Sticks",
+      "creator": "Nick Naveda",
+      "date": "2027-02-04",
+      "month": "2027-02",
+      "platforms": [
+        "Netflix"
+      ],
+      "season": 1,
+      "popularity": 1.67,
+      "url": "https://www.themoviedb.org/tv/310456/season/1",
+      "cover": "https://image.tmdb.org/t/p/w342/yNNvYA6ewY2S9fD9fWwkyaHAJPs.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Świat pluszowych przyjaciół",
+      "creator": "Alex Rockwell",
+      "date": "2027-02-04",
+      "month": "2027-02",
+      "platforms": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ],
+      "season": 2,
+      "popularity": 4.1835,
+      "url": "https://www.themoviedb.org/tv/209130/season/2",
+      "cover": "https://image.tmdb.org/t/p/w342/8T6vX27lo43a9GUSUeu9AFMR3fi.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Kocham LA",
+      "creator": "Rachel Sennott",
+      "date": "2027-02-07",
+      "month": "2027-02",
+      "platforms": [
+        "HBO Max"
+      ],
+      "season": 2,
+      "popularity": 8.2782,
+      "url": "https://www.themoviedb.org/tv/271053/season/2",
+      "cover": "https://image.tmdb.org/t/p/w342/h4LEHWxwmpLWhPGrMyb5rz4X5Ls.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Szepty mroku",
+      "creator": "Graham Roland",
+      "date": "2027-02-07",
+      "month": "2027-02",
+      "platforms": [
+        "CDA Premium"
+      ],
+      "season": 5,
+      "popularity": 20.6656,
+      "url": "https://www.themoviedb.org/tv/128904/season/5",
+      "cover": "https://image.tmdb.org/t/p/w342/kIxtHMufRxukovXuTkG3KbmHIPp.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Barbershop",
+      "creator": "Marshall Todd",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [
+        "Prime Video"
+      ],
+      "season": 1,
+      "popularity": 2.5757,
+      "url": "https://www.themoviedb.org/tv/291377/season/1",
+      "cover": "https://image.tmdb.org/t/p/w342/4zhQFOzxQ2fmXQvd4WOotwOyq1V.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Młodzi zdolni",
+      "creator": "Will Sharpe",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [
+        "Apple TV"
+      ],
+      "season": 1,
+      "popularity": 4.6547,
+      "url": "https://www.themoviedb.org/tv/289549/season/1",
+      "cover": "https://image.tmdb.org/t/p/w342/8hMh9CJ3HA2sMbITNKkEInknAS9.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Prawnik z Lincolna",
+      "creator": "David E. Kelley",
+      "date": "2027-02-11",
+      "month": "2027-02",
+      "platforms": [
+        "Netflix"
+      ],
+      "season": 5,
+      "popularity": 46.6468,
+      "url": "https://www.themoviedb.org/tv/116799/season/5",
+      "cover": "https://image.tmdb.org/t/p/w342/wkhcqUXVi2J7kmZk0x6cnDn5GBK.jpg"
+    },
+    {
+      "type": "series",
+      "title": "En el círculo del asesino",
+      "creator": "Sergio G. Sánchez",
+      "date": "2027-02-12",
+      "month": "2027-02",
+      "platforms": [
+        "Netflix"
+      ],
+      "season": 1,
+      "popularity": 1.4414,
+      "url": "https://www.themoviedb.org/tv/303506/season/1",
+      "cover": ""
+    },
+    {
+      "type": "series",
+      "title": "Oswald",
+      "creator": "Jon Favreau",
+      "date": "2027-02-15",
+      "month": "2027-02",
+      "platforms": [
+        "Disney+"
+      ],
+      "season": 1,
+      "popularity": 6.8224,
+      "url": "https://www.themoviedb.org/tv/310113/season/1",
+      "cover": "https://image.tmdb.org/t/p/w342/oRuAtmu9p3eUQdYbm9TanWz1iKk.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Idź przodem, bracie",
+      "creator": "",
+      "date": "2027-02-17",
+      "month": "2027-02",
+      "platforms": [
+        "Netflix"
+      ],
+      "season": 2,
+      "popularity": 3.7633,
+      "url": "https://www.themoviedb.org/tv/217529/season/2",
+      "cover": "https://image.tmdb.org/t/p/w342/SInAQuoEdEWnWvkleSBTuGUXQT.jpg"
+    },
+    {
+      "type": "series",
+      "title": "NIEZWYCIĘŻONY",
+      "creator": "",
+      "date": "2027-02-17",
+      "month": "2027-02",
+      "platforms": [
+        "Amazon Prime Video"
+      ],
+      "season": 5,
+      "popularity": 70.4886,
+      "url": "https://www.themoviedb.org/tv/95557/season/5",
+      "cover": "https://image.tmdb.org/t/p/w342/lqUV2HyORKA4zdPCl7sGzgL9jXA.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Nadrabiaj miną",
+      "creator": "Benito Skinner",
+      "date": "2027-02-17",
+      "month": "2027-02",
+      "platforms": [
+        "Amazon Prime Video"
+      ],
+      "season": 2,
+      "popularity": 11.0635,
+      "url": "https://www.themoviedb.org/tv/247619/season/2",
+      "cover": "https://image.tmdb.org/t/p/w342/xerDRDrts2rt4GBYwWtKDmnoJtB.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Uznany za niewinnego",
+      "creator": "David E. Kelley",
+      "date": "2027-02-18",
+      "month": "2027-02",
+      "platforms": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ],
+      "season": 2,
+      "popularity": 16.104,
+      "url": "https://www.themoviedb.org/tv/156933/season/2",
+      "cover": "https://image.tmdb.org/t/p/w342/eqR41iOmHIEypiRb3CwopZCeSU9.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Wiek niewinności",
+      "creator": "Emma Frost",
+      "date": "2027-02-18",
+      "month": "2027-02",
+      "platforms": [
+        "Netflix"
+      ],
+      "season": 1,
+      "popularity": 2.379,
+      "url": "https://www.themoviedb.org/tv/289730/season/1",
+      "cover": "https://image.tmdb.org/t/p/w342/yZe9nsvXEoJj5sS4Fg2fVmgPiHW.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Amerykański tata",
+      "creator": "Matt Weitzman, Seth MacFarlane, Mike Barker",
+      "date": "2027-02-21",
+      "month": "2027-02",
+      "platforms": [
+        "Disney Plus"
+      ],
+      "season": 23,
+      "popularity": 156.526,
+      "url": "https://www.themoviedb.org/tv/1433/season/23",
+      "cover": "https://image.tmdb.org/t/p/w342/6dH0nuHYyjyYk2aAoPBXRPemrna.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Bob's Burgers",
+      "creator": "Jim Dauterive, Loren Bouchard",
+      "date": "2027-02-21",
+      "month": "2027-02",
+      "platforms": [
+        "Disney Plus"
+      ],
+      "season": 17,
+      "popularity": 103.5512,
+      "url": "https://www.themoviedb.org/tv/32726/season/17",
+      "cover": "https://image.tmdb.org/t/p/w342/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Family Guy: Głowa rodziny",
+      "creator": "Seth MacFarlane",
+      "date": "2027-02-21",
+      "month": "2027-02",
+      "platforms": [
+        "Disney Plus"
+      ],
+      "season": 25,
+      "popularity": 229.4866,
+      "url": "https://www.themoviedb.org/tv/1434/season/25",
+      "cover": "https://image.tmdb.org/t/p/w342/fObK6dxvhaqLkwgO8q4hAoWg11E.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Rycerz Siedmiu Królestw",
+      "creator": "George R.R. Martin, Ira Parker",
+      "date": "2027-02-21",
+      "month": "2027-02",
+      "platforms": [
+        "HBO Max"
+      ],
+      "season": 2,
+      "popularity": 38.8584,
+      "url": "https://www.themoviedb.org/tv/224372/season/2",
+      "cover": "https://image.tmdb.org/t/p/w342/64GEJke1ZRb8eMLZxbasW6BcPuB.jpg"
+    },
+    {
+      "type": "series",
+      "title": "The Walking Dead: Daryl Dixon",
+      "creator": "David Zabel",
+      "date": "2027-02-21",
+      "month": "2027-02",
+      "platforms": [
+        "CANAL+"
+      ],
+      "season": 4,
+      "popularity": 20.6271,
+      "url": "https://www.themoviedb.org/tv/211684/season/4",
+      "cover": "https://image.tmdb.org/t/p/w342/7JiHPMMvtbqeKzuscpLItO26wiQ.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Ballard",
+      "creator": "Kendall Sherwood",
+      "date": "2027-02-24",
+      "month": "2027-02",
+      "platforms": [
+        "Amazon Prime Video"
+      ],
+      "season": 2,
+      "popularity": 11.1661,
+      "url": "https://www.themoviedb.org/tv/239826/season/2",
+      "cover": "https://image.tmdb.org/t/p/w342/vHQGu6ducKC7JcDU6lqWyx7tWW5.jpg"
+    },
+    {
+      "type": "series",
+      "title": "Berliński ostry dyżur",
+      "creator": "Samuel Jefferson, Viktor Jakovleski",
+      "date": "2027-02-24",
+      "month": "2027-02",
+      "platforms": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ],
+      "season": 2,
+      "popularity": 6.0495,
+      "url": "https://www.themoviedb.org/tv/239362/season/2",
+      "cover": "https://image.tmdb.org/t/p/w342/bMN5yccRLoaYWHu4ViihVYGQq7R.jpg"
+    },
+    {
+      "type": "series",
+      "title": "DONOR/ドナー",
+      "creator": "藤井道人",
+      "date": "2027-02-25",
+      "month": "2027-02",
+      "platforms": [
+        "Netflix"
+      ],
+      "season": 1,
+      "popularity": 4.5488,
+      "url": "https://www.themoviedb.org/tv/346528/season/1",
+      "cover": "https://image.tmdb.org/t/p/w342/bUnNNpowM94QxNqBN0tIP6tXUXm.jpg"
     },
     {
       "type": "audiobook",
@@ -2603,6 +1989,18 @@
       "popularity": 0,
       "url": "https://audioteka.com/pl/audiobook/ulubione-rzeczy-lacey-flint-tom-1/",
       "cover": "https://atkcdn.audioteka.com/cc/9a/ulubione-rzeczy-lacey-flint-tom-1/4.jpg?w=360&auto=format"
+    },
+    {
+      "type": "audiobook",
+      "title": "Schody. Wspomnienia",
+      "creator": "Sylvester Stallone",
+      "date": null,
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 0,
+      "url": "https://audioteka.com/pl/audiobook/schody-wspomnienia/",
+      "cover": "https://atkcdn.audioteka.com/cc/55/schody-wspomnienia/4.jpg?w=360&auto=format"
     },
     {
       "type": "audiobook",
@@ -2702,18 +2100,6 @@
     },
     {
       "type": "book",
-      "title": "My, diabły",
-      "creator": "Katarzyna Berenika Miszczuk",
-      "date": "2027-01-01",
-      "month": "2027-01",
-      "platforms": [],
-      "season": null,
-      "popularity": 110,
-      "url": "https://lubimyczytac.pl/ksiazka/5254297/my-diably",
-      "cover": ""
-    },
-    {
-      "type": "book",
       "title": "Sleep Tight, Evangeline",
       "creator": "Robert Galbraith",
       "date": "2027-01-01",
@@ -2804,7 +2190,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 189,
+      "popularity": 192,
       "url": "https://lubimyczytac.pl/ksiazka/5258082/fractured-souls",
       "cover": "https://s.lubimyczytac.pl/upload/books/5258000/5258082/1420918-170x243.jpg"
     },
@@ -2816,7 +2202,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 1100,
+      "popularity": 1171,
       "url": "https://lubimyczytac.pl/ksiazka/5270180/cicha-noc-nieznane-kulisy-zbrodni-polanieckiej",
       "cover": "https://s.lubimyczytac.pl/upload/books/5270000/5270180/1421736-170x243.jpg"
     },
@@ -2828,9 +2214,21 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 131,
+      "popularity": 150,
       "url": "https://lubimyczytac.pl/ksiazka/5271956/co-zrobilby-harry-jak-byc-bohaterem-w-prawdziwym-zyciu-lekcje-z-magicznego-swiata-harry-ego-pottera",
       "cover": "https://s.lubimyczytac.pl/upload/books/5271000/5271956/1414001-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Demarczyk. Karuzela z madonną. Biografia",
+      "creator": "Maria Wilczek-Krupa",
+      "date": "2027-01-13",
+      "month": "2027-01",
+      "platforms": [],
+      "season": null,
+      "popularity": 115,
+      "url": "https://lubimyczytac.pl/ksiazka/5269758/demarczyk-karuzela-z-madonna-biografia",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5269000/5269758/1410368-170x243.jpg"
     },
     {
       "type": "book",
@@ -2840,7 +2238,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 291,
+      "popularity": 303,
       "url": "https://lubimyczytac.pl/ksiazka/5273111/miedzy-wierszami",
       "cover": "https://s.lubimyczytac.pl/upload/books/5273000/5273111/1415773-170x243.jpg"
     },
@@ -2852,7 +2250,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 181,
+      "popularity": 185,
       "url": "https://lubimyczytac.pl/ksiazka/5265064/trafienie",
       "cover": "https://s.lubimyczytac.pl/upload/books/5265000/5265064/1411087-170x243.jpg"
     },
@@ -2864,7 +2262,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 238,
+      "popularity": 240,
       "url": "https://lubimyczytac.pl/ksiazka/5277623/two-can-play",
       "cover": "https://s.lubimyczytac.pl/upload/books/5277000/5277623/1423125-170x243.jpg"
     },
@@ -2876,7 +2274,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 276,
+      "popularity": 291,
       "url": "https://lubimyczytac.pl/ksiazka/5268435/under-the-iron-sky-pod-zelaznym-niebem",
       "cover": "https://s.lubimyczytac.pl/upload/books/5268000/5268435/1420628-170x243.jpg"
     },
@@ -2900,7 +2298,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 155,
+      "popularity": 157,
       "url": "https://lubimyczytac.pl/ksiazka/5222074/rytual-zniszczenia",
       "cover": "https://s.lubimyczytac.pl/upload/books/5222000/5222074/1426741-170x243.jpg"
     },
@@ -2924,7 +2322,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 1168,
+      "popularity": 1172,
       "url": "https://lubimyczytac.pl/ksiazka/5231531/dwor-zapomnianej-melodii",
       "cover": "https://s.lubimyczytac.pl/upload/books/5231000/5231531/1394913-170x243.jpg"
     },
@@ -2936,7 +2334,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 137,
+      "popularity": 138,
       "url": "https://lubimyczytac.pl/ksiazka/5269082/dziesiec-mitow-na-temat-izraela",
       "cover": "https://s.lubimyczytac.pl/upload/books/5269000/5269082/1409225-170x243.jpg"
     },
@@ -2948,7 +2346,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 128,
+      "popularity": 131,
       "url": "https://lubimyczytac.pl/ksiazka/5231333/orlando",
       "cover": "https://s.lubimyczytac.pl/upload/books/5231000/5231333/1419496-170x243.jpg"
     },
@@ -2960,7 +2358,7 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 110,
+      "popularity": 112,
       "url": "https://lubimyczytac.pl/ksiazka/5270546/zbrodnia-za-zbrodnie",
       "cover": "https://s.lubimyczytac.pl/upload/books/5270000/5270546/1423830-170x243.jpg"
     },
@@ -2972,9 +2370,369 @@
       "month": "2027-01",
       "platforms": [],
       "season": null,
-      "popularity": 335,
+      "popularity": 336,
       "url": "https://lubimyczytac.pl/ksiazka/289394/corka-edenu",
       "cover": "https://s.lubimyczytac.pl/upload/books/289000/289394/1369443-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Bad Actors",
+      "creator": "Mick Herron",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 107,
+      "url": "https://lubimyczytac.pl/ksiazka/5233124/bad-actors",
+      "cover": ""
+    },
+    {
+      "type": "book",
+      "title": "Bramkarz",
+      "creator": "Ana Huang",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 178,
+      "url": "https://lubimyczytac.pl/ksiazka/5275267/bramkarz",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5275000/5275267/1421379-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Daggermouth",
+      "creator": "H.M. Wolfe",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 216,
+      "url": "https://lubimyczytac.pl/ksiazka/5243997/daggermouth",
+      "cover": ""
+    },
+    {
+      "type": "book",
+      "title": "Half City",
+      "creator": "Kate Golden",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 115,
+      "url": "https://lubimyczytac.pl/ksiazka/5262460/half-city",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5262000/5262460/1421381-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Latarka",
+      "creator": "Susan Choi",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 66,
+      "url": "https://lubimyczytac.pl/ksiazka/5239225/latarka",
+      "cover": ""
+    },
+    {
+      "type": "book",
+      "title": "Night Watch",
+      "creator": "Jayne Anne Phillips",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 79,
+      "url": "https://lubimyczytac.pl/ksiazka/5226867/night-watch",
+      "cover": ""
+    },
+    {
+      "type": "book",
+      "title": "Opowieści Zoe",
+      "creator": "John Scalzi",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 52,
+      "url": "https://lubimyczytac.pl/ksiazka/5279460/opowiesci-zoe",
+      "cover": ""
+    },
+    {
+      "type": "book",
+      "title": "Pasożyty umysłu. O zaraźliwych ideach, które zabijają zdrowy rozsądek",
+      "creator": "Gad Saad",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 127,
+      "url": "https://lubimyczytac.pl/ksiazka/5276443/pasozyty-umyslu-o-zarazliwych-ideach-ktore-zabijaja-zdrowy-rozsadek",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5276000/5276443/1420624-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Replikant",
+      "creator": "James Islington",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 38,
+      "url": "https://lubimyczytac.pl/ksiazka/5250013/replikant",
+      "cover": ""
+    },
+    {
+      "type": "book",
+      "title": "Ruby Fever",
+      "creator": "Ilona Andrews",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 279,
+      "url": "https://lubimyczytac.pl/ksiazka/5240574/ruby-fever",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5240000/5240574/1416633-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Strange Houses",
+      "creator": "Uketsu",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 225,
+      "url": "https://lubimyczytac.pl/ksiazka/5222164/strange-houses",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5222000/5222164/1417910-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Cienie wyryte ze złota",
+      "creator": "Brigid Kemmerer",
+      "date": "2027-02-02",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 49,
+      "url": "https://lubimyczytac.pl/ksiazka/5242104/cienie-wyryte-ze-zlota",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5242000/5242104/1426979-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "The Two-Body Problem",
+      "creator": "Ali Hazelwood",
+      "date": "2027-02-02",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 189,
+      "url": "https://lubimyczytac.pl/ksiazka/5264434/the-two-body-problem",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5264000/5264434/1401485-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Savor it",
+      "creator": "Tarah DeWitt",
+      "date": "2027-02-04",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 40,
+      "url": "https://lubimyczytac.pl/ksiazka/5261267/savor-it",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5261000/5261267/1427331-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Daemonica",
+      "creator": "Kaylie Smith",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 38,
+      "url": "https://lubimyczytac.pl/ksiazka/5260595/daemonica",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5260000/5260595/1417075-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Dom ciszy",
+      "creator": "Donato Carrisi",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 46,
+      "url": "https://lubimyczytac.pl/ksiazka/5274542/dom-ciszy",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5274000/5274542/1423163-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Dom przejścia",
+      "creator": "Artur Urbanowicz",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 205,
+      "url": "https://lubimyczytac.pl/ksiazka/5264643/dom-przejscia",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5264000/5264643/1409370-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Klątwa Goliata. Jak niszczono wielkie cywilizacje",
+      "creator": "Luke Kemp",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 110,
+      "url": "https://lubimyczytac.pl/ksiazka/5258686/klatwa-goliata-jak-niszczono-wielkie-cywilizacje",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5258000/5258686/1421893-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Krótki spacer przez szeroki świat",
+      "creator": "Douglas Westerbeke",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 35,
+      "url": "https://lubimyczytac.pl/ksiazka/5254417/krotki-spacer-przez-szeroki-swiat",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5254000/5254417/1419316-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Morderstwo przed ślubem",
+      "creator": "Merryn Allingham",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 81,
+      "url": "https://lubimyczytac.pl/ksiazka/5279456/morderstwo-przed-slubem",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5279000/5279456/1425028-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Nie zakochaj się we mnie",
+      "creator": "Paige Toon",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 92,
+      "url": "https://lubimyczytac.pl/ksiazka/5270543/nie-zakochaj-sie-we-mnie",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5270000/5270543/1426844-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Zodiac Academy: Przebudzenie",
+      "creator": "Caroline Peckham, Susanne Valenti",
+      "date": "2027-02-10",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 1078,
+      "url": "https://lubimyczytac.pl/ksiazka/5248126/zodiac-academy-przebudzenie",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5248000/5248126/1425525-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "The Realm Reaper",
+      "creator": "Julie Johnson",
+      "date": "2027-02-23",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 36,
+      "url": "https://lubimyczytac.pl/ksiazka/5242701/the-realm-reaper",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5242000/5242701/1404792-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Schody. Wspomnienia",
+      "creator": "Sylvester Stallone",
+      "date": "2027-02-24",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 364,
+      "url": "https://lubimyczytac.pl/ksiazka/5215063/schody-wspomnienia",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5215000/5215063/1414681-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Ten typ faceta",
+      "creator": "Stephanie Archer",
+      "date": "2027-02-24",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 76,
+      "url": "https://lubimyczytac.pl/ksiazka/5103835/ten-typ-faceta",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5103000/5103835/1423817-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Ziemia",
+      "creator": "Maggie O'Farrell",
+      "date": "2027-02-24",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 72,
+      "url": "https://lubimyczytac.pl/ksiazka/5242263/ziemia",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5242000/5242263/1420508-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Ziemia nie zapomina",
+      "creator": "Tana French",
+      "date": "2027-02-24",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 53,
+      "url": "https://lubimyczytac.pl/ksiazka/5274541/ziemia-nie-zapomina",
+      "cover": ""
+    },
+    {
+      "type": "book",
+      "title": "The Night We Met",
+      "creator": "Abby Jimenez",
+      "date": "2027-02-25",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 131,
+      "url": "https://lubimyczytac.pl/ksiazka/5270760/the-night-we-met",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5270000/5270760/1415051-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "Kartoniarz",
+      "creator": "Kōbō Abe",
+      "date": "2027-02-26",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 70,
+      "url": "https://lubimyczytac.pl/ksiazka/5274851/kartoniarz",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5274000/5274851/1418415-170x243.jpg"
+    },
+    {
+      "type": "book",
+      "title": "One Piece tom 101 - Supergwiazdy wkraczają na scenę",
+      "creator": "Eiichiro Oda",
+      "date": "2027-02-28",
+      "month": "2027-02",
+      "platforms": [],
+      "season": null,
+      "popularity": 71,
+      "url": "https://lubimyczytac.pl/ksiazka/5277485/one-piece-tom-101-supergwiazdy-wkraczaja-na-scene",
+      "cover": "https://s.lubimyczytac.pl/upload/books/5277000/5277485/1421973-170x243.jpg"
     }
   ],
   "errors": []
